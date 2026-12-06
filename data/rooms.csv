@@ -1,0 +1,47 @@
+﻿room,building,room_type,capacity,times_used_in_old_timetable,notes
+A1-205,A1,Classroom,,23,CAPACITY NEEDED
+A1-206,A1,Classroom,,21,CAPACITY NEEDED
+A1-207(LT),A1,Lecture Theatre,,18,CAPACITY NEEDED
+A1-301 Phy(Lab),A1,Physics Lab,,7,CAPACITY NEEDED
+A1-304.1,A1,Classroom,,22,CAPACITY NEEDED
+A1-304.2,A1,Classroom,,23,CAPACITY NEEDED
+A1-304.3,A1,Classroom,,21,CAPACITY NEEDED
+A1-304.4,A1,Classroom,,20,CAPACITY NEEDED
+A1-306.1,A1,Classroom,,22,CAPACITY NEEDED
+A1-306.2,A1,Classroom,,20,CAPACITY NEEDED
+A1-307(LT),A1,Lecture Theatre,,19,CAPACITY NEEDED
+A1-CL,A1,Computer Lab,,12,CAPACITY NEEDED
+A2-102,A2,Classroom,,21,CAPACITY NEEDED
+A2-103,A2,Classroom,,19,CAPACITY NEEDED
+A2-105,A2,Classroom,,20,CAPACITY NEEDED
+A2-108,A2,Classroom,,20,CAPACITY NEEDED
+A2-111,A2,Classroom,,18,CAPACITY NEEDED
+A2-112,A2,Classroom,,20,CAPACITY NEEDED
+A2-302 CL,A2,Computer Lab,,4,CAPACITY NEEDED
+A2-304 DLD(Lab),A2,DLD Lab,,8,CAPACITY NEEDED
+A2-305 CL,A2,Computer Lab,,3,CAPACITY NEEDED
+B1-305 CL,B1,Computer Lab,,4,CAPACITY NEEDED
+C1-B01,C1,Classroom,,21,CAPACITY NEEDED
+C1-B02,C1,Classroom,,17,CAPACITY NEEDED
+C1-B04,C1,Classroom,,21,CAPACITY NEEDED
+C1-B05,C1,Classroom,,18,CAPACITY NEEDED
+C1-B06,C1,Classroom,,17,CAPACITY NEEDED
+C1-B07,C1,Classroom,,17,CAPACITY NEEDED
+C1-B08,C1,Classroom,,15,CAPACITY NEEDED
+C2-(LT),C2,Lecture Theatre,,21,CAPACITY NEEDED
+C2-1CL,C2,Computer Lab,,14,CAPACITY NEEDED
+C2-2CL,C2,Computer Lab,,14,CAPACITY NEEDED
+C2-3CL,C2,Computer Lab,,11,CAPACITY NEEDED
+C2-4CL,C2,Computer Lab,,12,CAPACITY NEEDED
+C2-5CL,C2,Computer Lab,,13,CAPACITY NEEDED
+C2-7CL,C2,Computer Lab,,12,CAPACITY NEEDED
+C2-8CL,C2,Computer Lab,,13,CAPACITY NEEDED
+Online 1,ONLINE,Online,,1,virtual - no walking
+Online 2,ONLINE,Online,,1,virtual - no walking
+Online 3,ONLINE,Online,,1,virtual - no walking
+Online 4,ONLINE,Online,,1,virtual - no walking
+Online 5,ONLINE,Online,,1,virtual - no walking
+Online 6,ONLINE,Online,,1,virtual - no walking
+Online 7,ONLINE,Online,,1,virtual - no walking
+Online 8,ONLINE,Online,,1,virtual - no walking
+Online 9,ONLINE,Online,,1,virtual - no walking

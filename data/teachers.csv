@@ -1,0 +1,125 @@
+﻿teacher,events_per_week,weekly_slots,courses
+Adv. Aziz Ahmad Khan,2,6,Intellectual Property Law
+Dr. Abdul Waheed Khan,3,10,Computer Networks | Network Security
+Dr. Abid Ali,3,12,Machine Learning
+Dr. Adnan Iqbal,4,12,Computer Networks | Malware Analysis and Reverse Engineering
+Dr. Ahmed Abdullah,4,4,Islamic Studies
+Dr. Ali Nawaz,6,20,Deep Learning | Full Stack Developmentt | Natural Language Processing
+Dr. Anique Ahmed,8,24,Applied Physics
+Dr. Arshad Iqbal,4,12,Artificial Intelligence | Deep Learning
+Dr. Arslan Ali Raza,4,16,Natural Language Processing
+Dr. Asif TVF,3,10,Entrepreneurship | Professional Ethics
+Dr. Farooq Ali,4,12,Programming Fundamentals
+Dr. Huma Ayub Vine,8,24,Design and Analysis of Algorithms
+Dr. Ihteram Ali,6,18,Linear Algebra
+Dr. Ihtisham Ali,6,18,Artificial Intelligence | Data Structures & Algorithms
+Dr. Inam Ullah,2,6,Digital Logic Design
+Dr. Inayat Khan,6,20,Compiler Construction | Parallel and Distributed Computing
+Dr. Israr ur Rehman,4,12,Software Engineering
+Dr. Jamil Ahmed,4,12,Differential Equations
+Dr. Jawaid Iqbal,3,10,Data Warehousing | Introduction to Cyber Security
+Dr. M. Shoaib Khan,8,28,Design and Analysis of Algorithms | Parallel and Distributed Computing
+Dr. Muhammad Ejaz Khan,4,12,Computer Organization & Assembly Language | Design and Analysis of Algorithms
+Dr. Muhammad Shahid Iqbal Malik,6,18,Data Structures & Algorithms | Machine Learning for Structured Data
+Dr. Muhammad Shuaib Qureshi,4,12,Data Structures & Algorithms | Database Systems
+Dr. Muhammad Tariq,4,12,Big Data Management and Processing
+Dr. Muhammad Umair Khan,4,12,Design and Analysis of Algorithms
+Dr. Muhammad Zeeshan,1,4,Data Visualization
+Dr. Musadaq Mansoor,6,18,Database Systems | Software Project Management
+Dr. Nabeel Ahmed,3,12,Software Design and Architecture | Vulnerability Assessment & Rev Engineering
+Dr. Nadia Khan,8,24,Differential Equations | Linear Algebra
+Dr. Nasir Ali Shah,2,8,Parallel and Distributed Computing
+Dr. Rashid Naseem,2,6,Software Re-Engineering
+Dr. Rizwan Akhtar,6,18,Information Security | Introduction to Cyber Security
+Dr. Sheharyar Khan,6,20,Artificial Neural Networks | Nature Inspired Computing
+Dr. Tariq Hussain,4,16,Numerical Computations
+Dr. Touqeer Akhtar Nasir,4,8,Pakistan Studies
+Dr. Usama Arshad,4,12,Digital Forensics | Introduction to Cyber Security
+Dr. Usman Ali Khan,6,24,Understanding of Quran-I
+Dr. Uzma Khalil,2,6,English Language & Communication Skills
+Dr. Wajahat Ali,8,24,Database Systems | Introduction to Cyber Security
+Dr. Zahid Khan,8,24,Differential Equations | Linear Algebra
+Dr. Zia ud Din,4,12,Discrete Structures
+Engr. Haris Khan,8,24,Digital Logic Design
+Engr. Muhammad Ayaz,4,12,Digital Logic Design
+Engr. Yousaf Ali,2,6,Digital Logic Design
+Mr. Aamir Malik,8,24,Data Structures & Algorithms
+Mr. Abdul Moiz,6,30,Data Structures & Algorithms Lab | Fundamentals of ICT Lab
+Mr. Adeel Ashraf,4,12,English Language & Communication Skills
+Mr. Adil Ibrar Kazmi,8,24,Big Data Management and Processing | Computer Networks
+Mr. Ahmed,6,30,Parallel and Distributed Computing Lab
+Mr. Ahsan Naseer,6,30,Computer Networks Lab
+Mr. Arsalan,1,5,Network Security Lab
+Mr. Assad Ali,10,30,Design and Analysis of Algorithms | Digital Image Processing
+Mr. Attique Ahmed,6,30,Artificial Intelligence Lab | Software Design and Architecture Lab
+Mr. Behzad Gull,3,15,Applied Physics Lab
+Mr. Faraz Ali Shah,1,4,Professional Ethics
+Mr. Ibrahim Qureshi,1,5,Digital Logic Design Lab
+Mr. Ishaq Farid,6,30,Natural Language Processing Lab
+Mr. Jawad Ullah,6,18,Probability and Statistics
+Mr. Junaid Ali Khan,2,6,Software Engineering
+Mr. Khizer Hayat,3,15,Digital Image Processing Lab
+Mr. Luqman Shahzad,8,24,Information Security | Introduction to Cyber Security
+Mr. M. Ali,1,4,Introduction to Computer Lab
+Mr. Muddasar Yasin,6,30,Data Structures & Algorithms Lab | Parallel and Distributed Computing Lab
+Mr. Muhammad Hamza,4,12,Programming Fundamentals
+Mr. Muhammad Hassan,2,10,Fundamentals of ICT Lab
+Mr. Muhammad Umair LE,2,10,Applied Physics Lab
+Mr. Muhammad Younus,2,6,Entrepreneurship
+Mr. Nafees Ahmed,5,25,Programming for Artificial Intelligence Lab
+Mr. Obiadullah Miakhel,4,20,Artificial Intelligence Lab | Data Structures & Algorithms Lab
+Mr. Osama Niazi,4,20,Data Structures & Algorithms Lab
+Mr. Raja Siraj Gul,2,9,Natural Language Processing Lab
+Mr. Rizwan,2,6,Technical & Business Writing
+Mr. Sabir Shah,4,12,English Language & Communication Skills
+Mr. Sadeed Ahmad Khan,2,6,English Language & Communication Skills
+Mr. Salman Javed,8,24,Business Process Engineering | Fundamentals of ICT | Introduction to Data Science
+Mr. Shahzad Hassan,6,18,Data Structures & Algorithms | Software Engineering | Theory of Programming Languages
+Mr. Suleman Saboor,4,12,Information Assurance
+Mr. Syed Ahsan Ali Shah,6,18,Applied Physics
+Mr. Syed Hassan Ali Shah,4,16,Computer Vision
+Mr. Syed Saqlain Hassan,6,18,Programming Fundamentals
+Mr. Talal Khan,2,10,Computer Vision Lab | Vulnerability Assessment & Rev Engineering Lab
+Mr. Tariq Khan,6,18,Computer Networks
+Mr. Tariq Shah,4,8,Fundamentals of ICT
+Mr. Umair Shah,6,18,Cloud Computing | Computer Networks
+Mr. Umar Farooq,4,12,Compiler Construction
+Mr. Usama Ahmed Khan,7,22,Artificial Intelligence | Natural Language Processing
+Mr. Usman Abbas Gondal,4,12,Data Structures & Algorithms
+Mr. Usman Nawaz,7,22,Cloud Computing | Natural Language Processing
+Mr. Yaseen Khan,3,15,Digital Logic Design Lab
+Mr. Yasin Danish,10,30,English Language & Communication Skills | Technical & Business Writing
+Mr. Zubair Khan,8,28,Organizational Behaviour | Professional Ethics
+Ms. Aneela Bibi,4,12,Foundation Mathematics-1
+Ms. Anum Hafeez,5,25,Data Structures & Algorithms Lab | Database Systems Lab
+Ms. Aroob Shahzad,2,10,Artificial Neural Networks Lab
+Ms. Ayesha Irshad,2,6,Introduction to Cyber Security
+Ms. Faiza Bukhari,5,24,Programming Fundamentals Lab
+Ms. Fatima Imtiaz,8,24,Inferential Statistics | Probability and Statistics
+Ms. Fatima Shuja,4,12,Organizational Behaviour
+Ms. Ilsa Sheraz,5,25,Data Mining Lab | Data Visualization Lab | Data Warehousing Lab | Introduction to Data Science Lab
+Ms. Inshira Hassan,6,30,Data Structures & Algorithms Lab | Fundamentals of ICT Lab
+Ms. Iqra Kanwal,10,24,Fundamentals of ICT | Programming Fundamentals
+Ms. Isra Zafat,8,24,Big Data Management and Processing | Programming Fundamentals
+Ms. Javeria Naz,9,28,Big Data Management and Processing | Data Mining | Knowledge Representation and Reasoning
+Ms. Laiba Shahid,2,10,Fundamentals of ICT Lab
+Ms. Mahnoor,8,24,Data Structures & Algorithms | Discrete Structures
+Ms. Maleeha Khalid,8,24,Software Engineering | Software Testing Tools and Techniques
+Ms. Maria Bibi,4,12,Mobile Application Development
+Ms. Maryam Kousar,10,30,Foundation Mathematics-1 | Linear Algebra
+Ms. Muntaha Faisal,2,10,Applied Physics Lab
+Ms. Naima Bashir,8,24,Foundation Mathematics-1 | Quantitative Reasoning-I
+Ms. Nawal Khan,8,24,Cloud Computing
+Ms. Omama Sajid,6,30,Data Structures & Algorithms Lab | Machine Learning Lab
+Ms. Qandil Fatima,6,30,Programming Fundamentals Lab
+Ms. Rameesha Zia,6,20,Deep Learning | Machine Learning
+Ms. Sabahat Rahim,2,10,Digital Logic Design Lab
+Ms. Shakeela Shaheen,3,15,Computer Vision Lab
+Ms. Sonia Rafaqat,5,16,Formal Methods in Software Engineering | Software Design and Architecture
+Ms. Tayyaba Shaukat,8,24,Applied Statistics | Probability and Statistics
+Ms. Umme Habiba,5,20,Programming for Artificial Intelligence
+Ms. Uttam Jamshed,6,30,Computer Networks Lab | Fundamentals of ICT Lab | Programming Fundamentals Lab
+Ms. Zainab Tahir,10,30,Human Computer Interaction | UI/UX Design
+Ms. Zawish Noor,6,30,Computer Organization & Assembly Language Lab | Numerical Computations Lab
+Ms. Zoya Durrani,2,10,Digital Logic Design Lab
+Prof. Dr. Babar Nazir,5,16,Data Structures & Algorithms | Parallel and Distributed Computing

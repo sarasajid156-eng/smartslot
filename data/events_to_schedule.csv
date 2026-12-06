@@ -1,0 +1,611 @@
+﻿event_id,course,course_type,teacher,groups,n_groups,duration_slots,duration_hours,needs_room_type,old_day,old_start,old_end,old_room
+E001,Applied Physics,Lecture,Dr. Anique Ahmed,BSAI-F26 Green,1,3,1.5,Classroom,Fri,09:00,10:30,A1-304.3
+E002,Design and Analysis of Algorithms,Lecture,Dr. Huma Ayub Vine,BSAI-F24 Blue,1,3,1.5,Classroom,Fri,09:00,10:30,A1-306.1
+E003,Design and Analysis of Algorithms,Lecture,Dr. Muhammad Umair Khan,BSAI-F24 Yellow,1,3,1.5,Classroom,Fri,09:00,10:30,A2-102
+E004,Digital Forensics,Lecture,Dr. Usama Arshad,BSCS-F23 Green,1,3,1.5,Classroom,Fri,09:00,10:30,C1-B04
+E005,Digital Logic Design,Lecture,Engr. Haris Khan,BSCS-F25 Red,1,3,1.5,Lecture Theatre,Fri,09:00,10:30,C2-(LT)
+E006,Information Security,Lecture,Mr. Luqman Shahzad,BSAI-F23 Blue;BSCS-S23,2,3,1.5,Classroom,Fri,09:00,10:30,A1-306.2
+E007,Islamic Studies,Online,Dr. Ahmed Abdullah,BSAI-F26 Red;BSAI-F26 Yellow,2,1,0.5,Online,Fri,09:00,09:30,Online 3
+E008,Mobile Application Development,Lecture,Ms. Maria Bibi,BSCS-S24,1,3,1.5,Classroom,Fri,09:00,10:30,A2-108
+E009,Numerical Computations Lab,Lab,Ms. Zawish Noor,BSCS-F24 Blue,1,5,2.5,Computer Lab,Fri,09:00,11:30,C2-5CL
+E010,Organizational Behaviour,Lecture,Mr. Zubair Khan,BSAI-S23;BSDS-S23;BSSE-F25 Green,3,3,1.5,Lecture Theatre,Fri,09:00,10:30,A1-307(LT)
+E011,Parallel and Distributed Computing,Lecture,Dr. M. Shoaib Khan,BSCYS-F24 Blue,1,4,2.0,Classroom,Fri,09:00,11:00,A1-304.2
+E012,Parallel and Distributed Computing Lab,Lab,Mr. Ahmed,BSCYS-F24 Green,1,5,2.5,Computer Lab,Fri,09:00,11:30,C2-2CL
+E013,Programming Fundamentals,Lecture,Dr. Farooq Ali,BSCS-F26 Blue,1,3,1.5,Classroom,Fri,09:00,10:30,A2-103
+E014,Programming Fundamentals Lab,Lab,Ms. Qandil Fatima,BSCS-F26 Red,1,5,2.5,Computer Lab,Fri,09:00,11:30,C2-1CL
+E015,Programming Fundamentals Lab,Lab,Ms. Faiza Bukhari,BSDS-F26,1,5,2.5,Computer Lab,Fri,09:00,11:30,C2-8CL
+E016,Software Design and Architecture,Lecture,Ms. Sonia Rafaqat,BSSE-F24 Green,1,4,2.0,Classroom,Fri,09:00,11:00,A2-111
+E017,Software Engineering,Lecture,Mr. Shahzad Hassan,BSCS-F24 Green,1,3,1.5,Classroom,Fri,09:00,10:30,A2-105
+E018,Understanding of Quran-I,Lecture,Dr. Usman Ali Khan,BSCYS-F26 Blue;BSCYS-F26 Green,2,4,2.0,Lecture Theatre,Fri,09:00,11:00,A1-207(LT)
+E019,Cloud Computing,Lecture,Mr. Usman Nawaz,BSAI-S24 Blue,1,3,1.5,Classroom,Fri,10:00,11:30,A1-206
+E020,Software Re-Engineering,Online,Dr. Rashid Naseem,BSSE-F23 Blue;BSSE-F23 Green,2,3,1.5,Online,Fri,10:00,11:30,Online 1
+E021,Applied Physics,Lecture,Dr. Anique Ahmed,BSAI-F26 Green,1,3,1.5,Classroom,Fri,10:30,12:00,A1-304.3
+E022,Data Structures & Algorithms,Lecture,Mr. Shahzad Hassan,BSDS-F25 Blue,1,3,1.5,Classroom,Fri,10:30,12:00,A1-205
+E023,Database Systems,Lecture,Dr. Wajahat Ali,BSCS-F25 Red,1,3,1.5,Classroom,Fri,10:30,12:00,C1-B06
+E024,Design and Analysis of Algorithms,Lecture,Dr. Huma Ayub Vine,BSAI-F24 Red,1,3,1.5,Classroom,Fri,10:30,12:00,A1-304.1
+E025,Design and Analysis of Algorithms,Lecture,Dr. Muhammad Umair Khan,BSAI-F24 Orange,1,3,1.5,Classroom,Fri,10:30,12:00,A1-304.4
+E026,Digital Forensics,Lecture,Dr. Usama Arshad,BSCS-F23 Green,1,3,1.5,Classroom,Fri,10:30,12:00,C1-B04
+E027,Information Security,Lecture,Mr. Luqman Shahzad,BSAI-F23 Red,1,3,1.5,Classroom,Fri,10:30,12:00,A1-306.1
+E028,Professional Ethics,Lecture,Mr. Zubair Khan,BSAI-S23;BSCS-S23;BSDS-S23,3,3,1.5,Classroom,Fri,10:30,12:00,A2-102
+E029,Programming Fundamentals,Lecture,Dr. Farooq Ali,BSCS-F26 Green,1,3,1.5,Classroom,Fri,10:30,12:00,A1-306.2
+E030,Formal Methods in Software Engineering,Lecture,Ms. Sonia Rafaqat,BSSE-F25 Blue,1,3,1.5,Classroom,Fri,11:00,12:30,A2-103
+E031,Design and Analysis of Algorithms,Lecture,Dr. Muhammad Umair Khan,BSAI-F24 Yellow,1,3,1.5,Classroom,Fri,12:00,13:30,A2-102
+E032,Design and Analysis of Algorithms,Lecture,Dr. M. Shoaib Khan,BSCS-F24 Green,1,3,1.5,Classroom,Fri,12:00,13:30,A1-304.4
+E033,Design and Analysis of Algorithms,Lecture,Dr. Huma Ayub Vine,BSCS-F24 Blue,1,3,1.5,Classroom,Fri,12:00,13:30,A1-304.2
+E034,Introduction to Cyber Security,Lecture,Mr. Luqman Shahzad,BSCYS-F25 Blue,1,3,1.5,Classroom,Fri,12:00,13:30,A2-111
+E035,Introduction to Cyber Security,Lecture,Dr. Usama Arshad,BSAI-S23,1,3,1.5,Classroom,Fri,12:00,13:30,C1-B04
+E036,Programming Fundamentals,Lecture,Dr. Farooq Ali,BSCS-F26 Blue,1,3,1.5,Classroom,Fri,12:00,13:30,A1-304.1
+E037,Programming Fundamentals Lab,Lab,Ms. Qandil Fatima,BSAI-F26 Red,1,5,2.5,Computer Lab,Fri,12:00,14:30,C2-2CL
+E038,Programming Fundamentals Lab,Lab,Ms. Faiza Bukhari,BSCS-F26 Green,1,4,2.0,Computer Lab,Fri,12:00,14:00,C2-8CL
+E039,Understanding of Quran-I,Lecture,Dr. Usman Ali Khan,BSSE-F26 Blue;BSSE-F26 Green,2,4,2.0,Lecture Theatre,Fri,12:00,14:00,A1-307(LT)
+E040,Applied Physics,Lecture,Dr. Anique Ahmed,BSAI-F26 Blue,1,3,1.5,Classroom,Fri,12:30,14:00,A1-205
+E041,Pakistan Studies,Online,Dr. Touqeer Akhtar Nasir,BSCS-F26 Red;BSDS-F26,2,2,1.0,Online,Fri,12:30,13:30,Online 7
+E042,Computer Vision,Lecture,Mr. Syed Hassan Ali Shah,BSAI-F23 Red,1,4,2.0,Classroom,Fri,13:00,15:00,A1-306.1
+E043,Software Testing Tools and Techniques,Lecture,Ms. Maleeha Khalid,BSSE-F23 Blue,1,3,1.5,Classroom,Fri,13:00,14:30,C1-B01
+E044,Design and Analysis of Algorithms,Lecture,Dr. Muhammad Umair Khan,BSAI-F24 Orange,1,3,1.5,Classroom,Fri,13:30,15:00,A2-102
+E045,Applied Physics,Lecture,Dr. Anique Ahmed,BSCS-F26 Blue,1,3,1.5,Classroom,Fri,14:00,15:30,A1-304.1
+E046,Applied Physics,Lecture,Mr. Syed Ahsan Ali Shah,BSCS-F26 Red,1,3,1.5,Classroom,Fri,14:00,15:30,A2-112
+E047,Big Data Management and Processing,Lecture,Dr. Muhammad Tariq,BSAI-F24 Green,1,3,1.5,Lecture Theatre,Fri,14:00,15:30,A1-307(LT)
+E048,Compiler Construction,Lecture,Mr. Umar Farooq,BSCS-F24 Green,1,3,1.5,Classroom,Fri,14:00,15:30,A2-103
+E049,Computer Networks,Lecture,Mr. Adil Ibrar Kazmi,BSAI-F24 Blue,1,3,1.5,Classroom,Fri,14:00,15:30,C1-B02
+E050,Data Structures & Algorithms,Lecture,Mr. Usman Abbas Gondal,BSSE-F25 Green,1,3,1.5,Classroom,Fri,14:00,15:30,A1-304.2
+E051,Information Assurance,Lecture,Mr. Suleman Saboor,BSCYS-F24 Blue,1,3,1.5,Classroom,Fri,14:00,15:30,A1-306.2
+E052,Mobile Application Development,Lecture,Ms. Maria Bibi,BSCS-S24,1,3,1.5,Classroom,Fri,14:00,15:30,A2-108
+E053,Pakistan Studies,Online,Dr. Touqeer Akhtar Nasir,BSSE-F26 Blue;BSSE-F26 Green,2,2,1.0,Online,Fri,14:00,15:00,Online 9
+E054,Programming Fundamentals,Lecture,Mr. Syed Saqlain Hassan,BSAI-F26 Green,1,3,1.5,Classroom,Fri,14:00,15:30,A1-206
+E055,Programming Fundamentals,Lecture,Dr. Farooq Ali,BSCS-F26 Green,1,3,1.5,Classroom,Fri,14:00,15:30,A2-105
+E056,Programming Fundamentals,Lecture,Mr. Muhammad Hamza,BSCYS-F26 Green,1,3,1.5,Classroom,Fri,14:00,15:30,A1-205
+E057,Design and Analysis of Algorithms,Lecture,Dr. Huma Ayub Vine,BSAI-F24 Red,1,3,1.5,Classroom,Fri,14:30,16:00,A1-304.3
+E058,Programming Fundamentals Lab,Lab,Ms. Qandil Fatima,BSAI-F26 Yellow,1,5,2.5,Computer Lab,Fri,14:30,17:00,C2-1CL
+E059,Computer Vision,Lecture,Mr. Syed Hassan Ali Shah,BSAI-F23 Yellow,1,4,2.0,Classroom,Fri,15:00,17:00,A1-304.4
+E060,Data Visualization,Lecture,Dr. Muhammad Zeeshan,BSAI-F24 Orange,1,4,2.0,Classroom,Fri,15:00,17:00,C1-B05
+E061,Applied Physics,Lecture,Mr. Syed Ahsan Ali Shah,BSAI-F26 Red,1,3,1.5,Classroom,Fri,15:30,17:00,A2-111
+E062,Big Data Management and Processing,Lecture,Dr. Muhammad Tariq,BSAI-F24 Blue,1,3,1.5,Classroom,Fri,15:30,17:00,A1-304.1
+E063,Compiler Construction,Lecture,Mr. Umar Farooq,BSCS-F24 Blue,1,3,1.5,Classroom,Fri,15:30,17:00,A2-102
+E064,Computer Networks,Lecture,Mr. Adil Ibrar Kazmi,BSAI-F24 Green,1,3,1.5,Lecture Theatre,Fri,15:30,17:00,C2-(LT)
+E065,Data Structures & Algorithms,Lecture,Mr. Usman Abbas Gondal,BSSE-F25 Blue,1,3,1.5,Classroom,Fri,15:30,17:00,A1-304.2
+E066,Foundation Mathematics-1,Lecture,Ms. Aneela Bibi,BSCS-F26 Blue;BSCS-F26 Green;BSCS-F26 Red,3,3,1.5,Classroom,Fri,15:30,17:00,C1-B07
+E067,Information Assurance,Lecture,Mr. Suleman Saboor,BSCYS-F24 Green,1,3,1.5,Classroom,Fri,15:30,17:00,A1-306.1
+E068,Introduction to Cyber Security,Lecture,Dr. Usama Arshad,BSAI-S23,1,3,1.5,Classroom,Fri,15:30,17:00,C1-B04
+E069,Islamic Studies,Online,Dr. Ahmed Abdullah,BSAI-F26 Blue;BSAI-F26 Green,2,1,0.5,Online,Fri,15:30,16:00,Online 2
+E070,Programming Fundamentals,Lecture,Mr. Muhammad Hamza,BSCYS-F26 Blue,1,3,1.5,Classroom,Fri,15:30,17:00,A1-205
+E071,Programming Fundamentals,Lecture,Mr. Syed Saqlain Hassan,BSSE-F26 Green,1,3,1.5,Classroom,Fri,15:30,17:00,A1-206
+E072,Technical & Business Writing,Lecture,Mr. Rizwan,BSCYS-F25 Red,1,3,1.5,Classroom,Fri,15:30,17:00,A1-306.2
+E073,Theory of Programming Languages,Lecture,Mr. Shahzad Hassan,BSCS-S24,1,3,1.5,Classroom,Fri,15:30,17:00,C1-B01
+E074,Artificial Intelligence Lab,Lab,Mr. Attique Ahmed,BSCYS-F25 Red,1,5,2.5,Computer Lab,Mon,09:00,11:30,C2-5CL
+E075,Big Data Management and Processing,Lecture,Mr. Adil Ibrar Kazmi,BSAI-F24 Red,1,3,1.5,Lecture Theatre,Mon,09:00,10:30,C2-(LT)
+E076,Big Data Management and Processing,Lecture,Ms. Isra Zafat,BSAI-F24 Yellow,1,3,1.5,Classroom,Mon,09:00,10:30,A2-102
+E077,Big Data Management and Processing,Lecture,Ms. Javeria Naz,BSCS-F23 Red,1,3,1.5,Classroom,Mon,09:00,10:30,A1-304.2
+E078,Cloud Computing,Lecture,Ms. Nawal Khan,BSCS-F24 Green,1,3,1.5,Classroom,Mon,09:00,10:30,A1-304.1
+E079,Computer Networks,Lecture,Dr. Adnan Iqbal,BSAI-F24 Orange,1,3,1.5,Classroom,Mon,09:00,10:30,C1-B05
+E080,Computer Networks,Lecture,Mr. Umair Shah,BSCS-S24,1,3,1.5,Classroom,Mon,09:00,10:30,A2-103
+E081,Computer Networks Lab,Lab,Mr. Ahsan Naseer,BSAI-F24 Green,1,5,2.5,Computer Lab,Mon,09:00,11:30,C2-1CL
+E082,Computer Vision,Lecture,Mr. Syed Hassan Ali Shah,BSAI-F23 Green,1,4,2.0,Classroom,Mon,09:00,11:00,A1-304.4
+E083,Data Structures & Algorithms Lab,Lab,Mr. Osama Niazi,BSCYS-F25 Blue,1,5,2.5,Computer Lab,Mon,09:00,11:30,A1-CL
+E084,Data Warehousing,Lecture,Dr. Jawaid Iqbal,BSDS-F23,1,4,2.0,Lecture Theatre,Mon,09:00,11:00,A1-207(LT)
+E085,Database Systems Lab,Lab,Ms. Anum Hafeez,BSCS-F25 Red,1,5,2.5,Computer Lab,Mon,09:00,11:30,C2-7CL
+E086,Digital Image Processing,Lecture,Mr. Assad Ali,BSDS-F24,1,3,1.5,Classroom,Mon,09:00,10:30,A2-111
+E087,Digital Logic Design,Lecture,Dr. Inam Ullah,BSAI-F25 Red,1,3,1.5,Classroom,Mon,09:00,10:30,A1-206
+E088,Digital Logic Design,Lecture,Engr. Haris Khan,BSCS-F25 Blue,1,3,1.5,Lecture Theatre,Mon,09:00,10:30,A1-307(LT)
+E089,Digital Logic Design Lab,Lab,Mr. Yaseen Khan,BSAI-F25 Orange,1,5,2.5,DLD Lab,Mon,09:00,11:30,A2-304 DLD(Lab)
+E090,Discrete Structures,Lecture,Ms. Mahnoor,BSDS-F26,1,3,1.5,Classroom,Mon,09:00,10:30,A1-304.3
+E091,Foundation Mathematics-1,Lecture,Ms. Maryam Kousar,BSCYS-F26 Blue;BSCYS-F26 Green,2,3,1.5,Classroom,Mon,09:00,10:30,C1-B04
+E092,Fundamentals of ICT Lab,Lab,Ms. Inshira Hassan,BSAI-F26 Yellow,1,5,2.5,Computer Lab,Mon,09:00,11:30,C2-3CL
+E093,Fundamentals of ICT Lab,Lab,Mr. Abdul Moiz,BSCS-F26 Green,1,5,2.5,Computer Lab,Mon,09:00,11:30,C2-2CL
+E094,Linear Algebra,Lecture,Dr. Nadia Khan,BSAI-F24 Blue,1,3,1.5,Classroom,Mon,09:00,10:30,A2-105
+E095,Nature Inspired Computing,Lecture,Dr. Sheharyar Khan,BSAI-S24 Green,1,3,1.5,Classroom,Mon,09:00,10:30,C1-B08
+E096,Parallel and Distributed Computing,Lecture,Dr. Nasir Ali Shah,BSAI-F23 Blue,1,4,2.0,Classroom,Mon,09:00,11:00,A1-306.1
+E097,Probability and Statistics,Lecture,Ms. Fatima Imtiaz,BSAI-F25 Blue,1,3,1.5,Classroom,Mon,09:00,10:30,A2-108
+E098,Programming Fundamentals,Lecture,Ms. Iqra Kanwal,BSAI-F26 Red,1,3,1.5,Classroom,Mon,09:00,10:30,A1-205
+E099,Programming Fundamentals Lab,Lab,Ms. Faiza Bukhari,BSAI-F26 Green,1,5,2.5,Computer Lab,Mon,09:00,11:30,C2-8CL
+E100,Programming Fundamentals Lab,Lab,Ms. Qandil Fatima,BSCS-F26 Blue,1,5,2.5,Computer Lab,Mon,09:00,11:30,C2-4CL
+E101,Programming for Artificial Intelligence,Lecture,Ms. Umme Habiba,BSAI-F25 Green,1,4,2.0,Classroom,Mon,09:00,11:00,A1-306.2
+E102,Software Engineering,Lecture,Ms. Maleeha Khalid,BSSE-F25 Green,1,3,1.5,Classroom,Mon,09:00,10:30,C1-B01
+E103,Technical & Business Writing,Lecture,Mr. Yasin Danish,BSCYS-F25 Green,1,3,1.5,Classroom,Mon,09:00,10:30,A2-112
+E104,Differential Equations,Lecture,Dr. Zahid Khan,BSCYS-F24 Green,1,3,1.5,Classroom,Mon,09:30,11:00,C1-B06
+E105,Probability and Statistics,Lecture,Ms. Tayyaba Shaukat,BSCS-F25 Green,1,3,1.5,Classroom,Mon,09:30,11:00,C1-B07
+E106,Artificial Intelligence,Lecture,Dr. Arshad Iqbal,BSCYS-F25 Green,1,3,1.5,Classroom,Mon,10:30,12:00,C1-B08
+E107,Big Data Management and Processing,Lecture,Ms. Javeria Naz,BSCS-F23 Green,1,3,1.5,Classroom,Mon,10:30,12:00,A2-112
+E108,Cloud Computing,Lecture,Ms. Nawal Khan,BSCS-F24 Blue,1,3,1.5,Classroom,Mon,10:30,12:00,A1-304.3
+E109,Computer Networks,Lecture,Mr. Adil Ibrar Kazmi,BSSE-F24 Green,1,3,1.5,Classroom,Mon,10:30,12:00,A1-205
+E110,Computer Networks,Lecture,Dr. Abdul Waheed Khan,BSSE-F24 Blue,1,3,1.5,Classroom,Mon,10:30,12:00,C1-B01
+E111,Database Systems,Lecture,Dr. Muhammad Shuaib Qureshi,BSCS-F25 Blue,1,3,1.5,Classroom,Mon,10:30,12:00,C1-B02
+E112,Design and Analysis of Algorithms,Lecture,Dr. Muhammad Ejaz Khan,BSCS-F24 Yellow,1,3,1.5,Classroom,Mon,10:30,12:00,C1-B04
+E113,Differential Equations,Lecture,Dr. Jamil Ahmed,BSAI-F24 Red;BSAI-F24 Yellow,2,3,1.5,Lecture Theatre,Mon,10:30,12:00,C2-(LT)
+E114,Fundamentals of ICT,Lecture,Mr. Tariq Shah,BSCYS-F26 Blue,1,2,1.0,Classroom,Mon,10:30,11:30,A1-304.2
+E115,Probability and Statistics,Lecture,Mr. Jawad Ullah,BSAI-F25 Red,1,3,1.5,Classroom,Mon,10:30,12:00,A1-206
+E116,Computer Networks,Lecture,Mr. Umair Shah,BSCS-S24,1,3,1.5,Classroom,Mon,11:00,12:30,A2-108
+E117,Discrete Structures,Lecture,Ms. Mahnoor,BSDS-F26,1,3,1.5,Classroom,Mon,11:00,12:30,A1-304.4
+E118,Inferential Statistics,Lecture,Ms. Fatima Imtiaz,BSDS-F24,1,3,1.5,Lecture Theatre,Mon,11:00,12:30,A1-307(LT)
+E119,Information Security,Lecture,Dr. Rizwan Akhtar,BSAI-F23 Green,1,3,1.5,Classroom,Mon,11:00,12:30,C1-B05
+E120,Parallel and Distributed Computing,Lecture,Dr. Nasir Ali Shah,BSAI-F23 Red,1,4,2.0,Classroom,Mon,11:00,13:00,A1-306.2
+E121,Professional Ethics,Lecture,Mr. Zubair Khan,BSAI-F25 Blue;BSAI-F25 Green,2,4,2.0,Lecture Theatre,Mon,11:00,13:00,A1-207(LT)
+E122,Programming Fundamentals,Lecture,Ms. Isra Zafat,BSCS-F26 Red,1,3,1.5,Classroom,Mon,11:00,12:30,A1-304.1
+E123,Programming for Artificial Intelligence,Lecture,Ms. Umme Habiba,BSAI-F25 Yellow,1,4,2.0,Classroom,Mon,11:00,13:00,A2-111
+E124,Artificial Neural Networks Lab,Lab,Ms. Aroob Shahzad,BSAI-S24 Blue,1,5,2.5,Computer Lab,Mon,11:30,14:00,A1-CL
+E125,Computer Vision,Lecture,Mr. Syed Hassan Ali Shah,BSAI-F23 Blue,1,4,2.0,Classroom,Mon,11:30,13:30,A2-105
+E126,Data Structures & Algorithms,Lecture,Mr. Aamir Malik,BSCYS-F25 Blue,1,3,1.5,Classroom,Mon,11:30,13:00,A2-103
+E127,Introduction to Cyber Security,Lecture,Dr. Jawaid Iqbal,BSCYS-F25 Red,1,3,1.5,Classroom,Mon,11:30,13:00,C1-B07
+E128,Introduction to Data Science Lab,Lab,Ms. Ilsa Sheraz,BSDS-F25 Blue,1,5,2.5,Computer Lab,Mon,11:30,14:00,C2-2CL
+E129,Machine Learning Lab,Lab,Ms. Omama Sajid,BSAI-F24 Blue,1,5,2.5,Computer Lab,Mon,11:30,14:00,C2-3CL
+E130,Parallel and Distributed Computing,Lecture,Dr. M. Shoaib Khan,BSCYS-F24 Green,1,4,2.0,Classroom,Mon,11:30,13:30,A2-102
+E131,Programming Fundamentals Lab,Lab,Ms. Uttam Jamshed,BSCYS-F26 Blue,1,5,2.5,Computer Lab,Mon,11:30,14:00,C2-8CL
+E132,Programming for Artificial Intelligence Lab,Lab,Mr. Nafees Ahmed,BSAI-F25 Orange,1,5,2.5,Computer Lab,Mon,11:30,14:00,C2-5CL
+E133,Computer Networks,Lecture,Mr. Tariq Khan,BSAI-F24 Yellow,1,3,1.5,Classroom,Mon,12:00,13:30,A1-205
+E134,Data Structures & Algorithms,Lecture,Dr. Muhammad Shuaib Qureshi,BSCS-F25 Green,1,3,1.5,Classroom,Mon,12:00,13:30,C1-B01
+E135,Data Structures & Algorithms,Lecture,Prof. Dr. Babar Nazir,BSCS-F25 Blue,1,3,1.5,Classroom,Mon,12:00,13:30,C1-B06
+E136,Database Systems,Lecture,Dr. Wajahat Ali,BSCS-F25 Red,1,3,1.5,Classroom,Mon,12:00,13:30,A1-304.2
+E137,Digital Image Processing,Lecture,Mr. Assad Ali,BSAI-S24 Green,1,3,1.5,Lecture Theatre,Mon,12:00,13:30,C2-(LT)
+E138,Parallel and Distributed Computing Lab,Lab,Mr. Ahmed,BSCS-F23 Green,1,5,2.5,Computer Lab,Mon,12:00,14:30,C2-1CL
+E139,Software Design and Architecture Lab,Lab,Mr. Attique Ahmed,BSSE-F24 Green,1,5,2.5,Computer Lab,Mon,12:00,14:30,C2-7CL
+E140,Software Engineering,Lecture,Ms. Maleeha Khalid,BSSE-F25 Blue,1,3,1.5,Classroom,Mon,12:00,13:30,C1-B08
+E141,Technical & Business Writing,Lecture,Mr. Yasin Danish,BSCYS-F25 Green,1,3,1.5,Classroom,Mon,12:00,13:30,A2-112
+E142,Human Computer Interaction,Lecture,Ms. Zainab Tahir,BSSE-F24 Blue,1,3,1.5,Classroom,Mon,12:30,14:00,A1-304.1
+E143,Inferential Statistics,Lecture,Ms. Fatima Imtiaz,BSDS-F24,1,3,1.5,Classroom,Mon,12:30,14:00,A2-108
+E144,Malware Analysis and Reverse Engineering,Lecture,Dr. Adnan Iqbal,BSCYS-F23 Blue;BSCYS-F23 Green,2,3,1.5,Classroom,Mon,12:30,14:00,C1-B04
+E145,Natural Language Processing Lab,Lab,Mr. Ishaq Farid,BSAI-F23 Green,1,5,2.5,Computer Lab,Mon,12:30,15:00,C2-4CL
+E146,Programming Fundamentals,Lecture,Ms. Iqra Kanwal,BSAI-F26 Red,1,3,1.5,Lecture Theatre,Mon,12:30,14:00,A1-307(LT)
+E147,English Language & Communication Skills,Lecture,Mr. Sabir Shah,BSCS-F26 Green,1,3,1.5,Classroom,Mon,13:00,14:30,A1-304.4
+E148,Introduction to Cyber Security,Lecture,Dr. Jawaid Iqbal,BSCYS-F25 Red,1,3,1.5,Classroom,Mon,13:00,14:30,C1-B07
+E149,Introduction to Cyber Security,Lecture,Dr. Rizwan Akhtar,BSCYS-F24 Blue,1,3,1.5,Classroom,Mon,13:00,14:30,C1-B02
+E150,Linear Algebra,Lecture,Dr. Nadia Khan,BSAI-F24 Green,1,3,1.5,Classroom,Mon,13:00,14:30,A2-111
+E151,Probability and Statistics,Lecture,Mr. Jawad Ullah,BSAI-F25 Yellow,1,3,1.5,Classroom,Mon,13:00,14:30,A1-206
+E152,Programming Fundamentals,Lecture,Ms. Isra Zafat,BSAI-F26 Blue,1,3,1.5,Classroom,Mon,13:00,14:30,A1-304.3
+E153,Compiler Construction,Lecture,Dr. Inayat Khan,BSCS-F24 Red,1,3,1.5,Classroom,Mon,13:30,15:00,A2-105
+E154,Data Structures & Algorithms,Lecture,Mr. Aamir Malik,BSCYS-F25 Blue,1,3,1.5,Classroom,Mon,13:30,15:00,C1-B06
+E155,Data Structures & Algorithms,Lecture,Prof. Dr. Babar Nazir,BSCS-F25 Red,1,3,1.5,Classroom,Mon,13:30,15:00,C1-B05
+E156,English Language & Communication Skills,Lecture,Mr. Yasin Danish,BSAI-F26 Green,1,3,1.5,Classroom,Mon,13:30,15:00,A1-306.2
+E157,Compiler Construction,Lecture,Mr. Umar Farooq,BSCS-F24 Green,1,3,1.5,Classroom,Mon,14:00,15:30,A1-306.1
+E158,Data Structures & Algorithms,Lecture,Mr. Usman Abbas Gondal,BSSE-F25 Green,1,3,1.5,Classroom,Mon,14:00,15:30,A1-304.2
+E159,Digital Logic Design,Lecture,Engr. Muhammad Ayaz,BSAI-F25 Blue,1,3,1.5,Classroom,Mon,14:00,15:30,A1-205
+E160,Digital Logic Design,Lecture,Engr. Haris Khan,BSAI-F25 Orange,1,3,1.5,Classroom,Mon,14:00,15:30,A2-108
+E161,Entrepreneurship,Lecture,Dr. Asif TVF,BSDS-F26,1,3,1.5,Lecture Theatre,Mon,14:00,15:30,A1-207(LT)
+E162,Formal Methods in Software Engineering,Lecture,Ms. Sonia Rafaqat,BSSE-F25 Blue,1,3,1.5,Classroom,Mon,14:00,15:30,A2-112
+E163,Introduction to Cyber Security,Lecture,Dr. Wajahat Ali,BSCYS-F26 Blue,1,3,1.5,Lecture Theatre,Mon,14:00,15:30,A1-307(LT)
+E164,Knowledge Representation and Reasoning,Lecture,Ms. Javeria Naz,BSAI-S24 Blue,1,3,1.5,Classroom,Mon,14:00,15:30,C1-B01
+E165,Linear Algebra,Lecture,Ms. Maryam Kousar,BSAI-F24 Orange,1,3,1.5,Lecture Theatre,Mon,14:00,15:30,C2-(LT)
+E166,Natural Language Processing,Lecture,Dr. Ali Nawaz,BSAI-F23 Blue,1,4,2.0,Classroom,Mon,14:00,16:00,C1-B04
+E167,Parallel and Distributed Computing,Lecture,Dr. M. Shoaib Khan,BSCS-F23 Blue,1,4,2.0,Classroom,Mon,14:00,16:00,A2-103
+E168,Probability and Statistics,Lecture,Ms. Tayyaba Shaukat,BSCS-F25 Green,1,3,1.5,Classroom,Mon,14:00,15:30,A1-304.1
+E169,Artificial Intelligence Lab,Lab,Mr. Obiadullah Miakhel,BSDS-F25 Blue,1,5,2.5,Computer Lab,Mon,14:30,17:00,C2-8CL
+E170,Big Data Management and Processing,Lecture,Mr. Adil Ibrar Kazmi,BSAI-F24 Red,1,3,1.5,Classroom,Mon,14:30,16:00,A2-102
+E171,Computer Networks Lab,Lab,Mr. Ahsan Naseer,BSSE-F24 Blue,1,5,2.5,Computer Lab,Mon,14:30,17:00,C2-1CL
+E172,Computer Networks Lab,Lab,Ms. Uttam Jamshed,BSDS-F23,1,5,2.5,Computer Lab,Mon,14:30,17:00,C2-3CL
+E173,Data Mining Lab,Lab,Ms. Ilsa Sheraz,BSDS-F24,1,5,2.5,Computer Lab,Mon,14:30,17:00,B1-305 CL
+E174,Database Systems Lab,Lab,Ms. Anum Hafeez,BSCS-F25 Blue,1,5,2.5,Computer Lab,Mon,14:30,17:00,C2-7CL
+E175,Design and Analysis of Algorithms,Lecture,Mr. Assad Ali,BSCYS-F24 Blue,1,3,1.5,Classroom,Mon,14:30,16:00,A2-111
+E176,English Language & Communication Skills,Lecture,Mr. Sabir Shah,BSCS-F26 Green,1,3,1.5,Classroom,Mon,14:30,16:00,C1-B07
+E177,Fundamentals of ICT,Lecture,Mr. Tariq Shah,BSCYS-F26 Green,1,2,1.0,Classroom,Mon,14:30,15:30,A1-206
+E178,Fundamentals of ICT Lab,Lab,Ms. Inshira Hassan,BSAI-F26 Red,1,5,2.5,Computer Lab,Mon,14:30,17:00,C2-2CL
+E179,Fundamentals of ICT Lab,Lab,Mr. Abdul Moiz,BSCS-F26 Blue,1,5,2.5,Computer Lab,Mon,14:30,17:00,A1-CL
+E180,Parallel and Distributed Computing Lab,Lab,Mr. Ahmed,BSCS-F23 Red,1,5,2.5,Computer Lab,Mon,14:30,17:00,A2-302 CL
+E181,Vulnerability Assessment & Rev Engineering Lab,Lab,Mr. Talal Khan,BSCYS-F23 Blue;BSCYS-F23 Green,2,5,2.5,Computer Lab,Mon,14:30,17:00,C2-5CL
+E182,Artificial Neural Networks,Lecture,Dr. Sheharyar Khan,BSAI-S24 Green,1,4,2.0,Classroom,Mon,15:00,17:00,A2-105
+E183,Introduction to Computer Lab,Lab,Mr. M. Ali,Pharmacy,1,4,2.0,Computer Lab,Mon,15:00,17:00,C2-4CL
+E184,Machine Learning,Lecture,Dr. Abid Ali,BSAI-F24 Green,1,4,2.0,Classroom,Mon,15:00,17:00,A1-304.3
+E185,Parallel and Distributed Computing,Lecture,Dr. Inayat Khan,BSAI-F23 Green,1,4,2.0,Classroom,Mon,15:00,17:00,A1-306.2
+E186,Compiler Construction,Lecture,Mr. Umar Farooq,BSCS-F24 Blue,1,3,1.5,Classroom,Mon,15:30,17:00,A2-112
+E187,Data Structures & Algorithms,Lecture,Mr. Aamir Malik,BSCYS-F25 Green,1,3,1.5,Classroom,Mon,15:30,17:00,C1-B02
+E188,Data Structures & Algorithms,Lecture,Mr. Usman Abbas Gondal,BSSE-F25 Blue,1,3,1.5,Classroom,Mon,15:30,17:00,A1-304.2
+E189,Differential Equations,Lecture,Dr. Nadia Khan,BSAI-F24 Orange,1,3,1.5,Classroom,Mon,15:30,17:00,A2-108
+E190,Digital Logic Design,Lecture,Engr. Muhammad Ayaz,BSAI-F25 Green,1,3,1.5,Classroom,Mon,15:30,17:00,A1-205
+E191,Digital Logic Design,Lecture,Engr. Haris Khan,BSCS-F25 Red,1,3,1.5,Classroom,Mon,15:30,17:00,A1-206
+E192,English Language & Communication Skills,Lecture,Mr. Yasin Danish,BSAI-F26 Blue,1,3,1.5,Classroom,Mon,15:30,17:00,C1-B01
+E193,English Language & Communication Skills,Lecture,Dr. Uzma Khalil,BSCYS-F26 Green,1,3,1.5,Classroom,Mon,15:30,17:00,A1-304.4
+E194,Entrepreneurship,Lecture,Dr. Asif TVF,BSDS-F26,1,3,1.5,Lecture Theatre,Mon,15:30,17:00,A1-207(LT)
+E195,Linear Algebra,Lecture,Dr. Zahid Khan,BSSE-F25 Green,1,3,1.5,Lecture Theatre,Mon,15:30,17:00,C2-(LT)
+E196,Linear Algebra,Lecture,Ms. Maryam Kousar,BSCS-F24 Yellow,1,3,1.5,Classroom,Mon,15:30,17:00,C1-B08
+E197,Probability and Statistics,Lecture,Ms. Fatima Imtiaz,BSAI-F25 Blue,1,3,1.5,Lecture Theatre,Mon,15:30,17:00,A1-307(LT)
+E198,Probability and Statistics,Lecture,Mr. Jawad Ullah,BSAI-F25 Red,1,3,1.5,Classroom,Mon,15:30,17:00,A1-306.1
+E199,Applied Physics Lab,Lab,Mr. Muhammad Umair LE,BSAI-F26 Red,1,5,2.5,Physics Lab,Thu,09:00,11:30,A1-301 Phy(Lab)
+E200,Artificial Neural Networks Lab,Lab,Ms. Aroob Shahzad,BSAI-S24 Green,1,5,2.5,Computer Lab,Thu,09:00,11:30,B1-305 CL
+E201,Cloud Computing,Lecture,Ms. Nawal Khan,BSCS-F24 Yellow,1,3,1.5,Classroom,Thu,09:00,10:30,A2-102
+E202,Cloud Computing,Lecture,Mr. Usman Nawaz,BSSE-F24 Green,1,3,1.5,Classroom,Thu,09:00,10:30,C1-B07
+E203,Computer Networks,Lecture,Mr. Adil Ibrar Kazmi,BSAI-F24 Blue,1,3,1.5,Classroom,Thu,09:00,10:30,A2-103
+E204,Data Structures & Algorithms,Lecture,Mr. Aamir Malik,BSCYS-F25 Red,1,3,1.5,Classroom,Thu,09:00,10:30,A1-304.3
+E205,Data Structures & Algorithms,Lecture,Ms. Mahnoor,BSAI-F25 Orange,1,3,1.5,Classroom,Thu,09:00,10:30,A2-105
+E206,Data Structures & Algorithms,Lecture,Dr. Ihtisham Ali,BSDS-F25 Green,1,3,1.5,Classroom,Thu,09:00,10:30,C1-B05
+E207,Data Visualization Lab,Lab,Ms. Ilsa Sheraz,BSAI-F24 Orange,1,5,2.5,Computer Lab,Thu,09:00,11:30,C2-1CL
+E208,Database Systems,Lecture,Dr. Musadaq Mansoor,BSCS-F25 Green,1,3,1.5,Classroom,Thu,09:00,10:30,C1-B01
+E209,Database Systems Lab,Lab,Ms. Anum Hafeez,BSDS-F24,1,5,2.5,Computer Lab,Thu,09:00,11:30,C2-5CL
+E210,Design and Analysis of Algorithms,Lecture,Mr. Assad Ali,BSCYS-F24 Green,1,3,1.5,Classroom,Thu,09:00,10:30,A1-306.1
+E211,Digital Logic Design,Lecture,Engr. Yousaf Ali,BSAI-F25 Yellow,1,3,1.5,Classroom,Thu,09:00,10:30,A1-304.2
+E212,Digital Logic Design,Lecture,Engr. Haris Khan,BSCS-F25 Blue,1,3,1.5,Classroom,Thu,09:00,10:30,A1-304.1
+E213,Digital Logic Design Lab,Lab,Ms. Sabahat Rahim,BSAI-F25 Green,1,5,2.5,DLD Lab,Thu,09:00,11:30,A2-304 DLD(Lab)
+E214,English Language & Communication Skills,Lecture,Mr. Yasin Danish,BSCYS-F26 Blue,1,3,1.5,Classroom,Thu,09:00,10:30,A2-108
+E215,Entrepreneurship,Lecture,Mr. Muhammad Younus,BSSE-F26 Blue;BSSE-F26 Green,2,3,1.5,Lecture Theatre,Thu,09:00,10:30,C2-(LT)
+E216,Fundamentals of ICT,Lecture,Mr. Salman Javed,BSCS-F26 Red,1,2,1.0,Classroom,Thu,09:00,10:00,A1-205
+E217,Linear Algebra,Lecture,Ms. Maryam Kousar,BSAI-F24 Yellow,1,3,1.5,Classroom,Thu,09:00,10:30,C1-B06
+E218,Machine Learning Lab,Lab,Ms. Omama Sajid,BSAI-F24 Green,1,5,2.5,Computer Lab,Thu,09:00,11:30,C2-7CL
+E219,Malware Analysis and Reverse Engineering,Lecture,Dr. Adnan Iqbal,BSCYS-F23 Blue;BSCYS-F23 Green,2,3,1.5,Classroom,Thu,09:00,10:30,C1-B02
+E220,Mobile Application Development,Lecture,Ms. Maria Bibi,BSSE-F24 Blue,1,3,1.5,Classroom,Thu,09:00,10:30,A2-111
+E221,Natural Language Processing Lab,Lab,Mr. Ishaq Farid,BSAI-F23 Blue,1,5,2.5,Computer Lab,Thu,09:00,11:30,A1-CL
+E222,Natural Language Processing Lab,Lab,Mr. Raja Siraj Gul,BSCS-F23 Red,1,5,2.5,Computer Lab,Thu,09:00,11:30,A2-302 CL
+E223,Numerical Computations Lab,Lab,Ms. Zawish Noor,BSCS-F24 Red,1,5,2.5,Computer Lab,Thu,09:00,11:30,C2-4CL
+E224,Parallel and Distributed Computing Lab,Lab,Mr. Muddasar Yasin,BSAI-F23 Yellow,1,5,2.5,Computer Lab,Thu,09:00,11:30,C2-3CL
+E225,Programming Fundamentals,Lecture,Ms. Iqra Kanwal,BSAI-F26 Yellow,1,3,1.5,Classroom,Thu,09:00,10:30,A1-306.2
+E226,Quantitative Reasoning-I,Lecture,Ms. Naima Bashir,BSCYS-F26 Green,1,3,1.5,Lecture Theatre,Thu,09:00,10:30,A1-207(LT)
+E227,Software Design and Architecture Lab,Lab,Mr. Attique Ahmed,BSSE-F24 Red,1,5,2.5,Computer Lab,Thu,09:00,11:30,C2-2CL
+E228,Understanding of Quran-I,Lecture,Dr. Usman Ali Khan,BSCS-F26 Blue;BSCS-F26 Green,2,4,2.0,Lecture Theatre,Thu,09:00,11:00,A1-307(LT)
+E229,Applied Physics,Lecture,Dr. Anique Ahmed,BSAI-F26 Blue,1,3,1.5,Classroom,Thu,09:30,11:00,A1-206
+E230,Data Structures & Algorithms,Lecture,Dr. Muhammad Shahid Iqbal Malik,BSAI-F25 Blue,1,3,1.5,Classroom,Thu,09:30,11:00,C1-B04
+E231,Deep Learning,Lecture,Ms. Rameesha Zia,BSSE-F23 Blue,1,3,1.5,Classroom,Thu,09:30,11:00,A1-304.4
+E232,Islamic Studies,Online,Dr. Ahmed Abdullah,BSCS-F26 Red,1,1,0.5,Online,Thu,10:00,10:30,Online 5
+E233,Programming Fundamentals,Lecture,Ms. Isra Zafat,BSDS-F26,1,3,1.5,Classroom,Thu,10:00,11:30,A2-112
+E234,Software Engineering,Lecture,Ms. Maleeha Khalid,BSSE-F25 Blue,1,3,1.5,Classroom,Thu,10:00,11:30,C1-B08
+E235,UI/UX Design,Lecture,Ms. Zainab Tahir,BSCS-F23 Blue,1,3,1.5,Classroom,Thu,10:00,11:30,A1-205
+E236,Applied Statistics,Lecture,Ms. Tayyaba Shaukat,BSDS-F25 Green,1,3,1.5,Classroom,Thu,10:30,12:00,C1-B06
+E237,Artificial Intelligence,Lecture,Mr. Usama Ahmed Khan,BSCYS-F25 Blue,1,3,1.5,Classroom,Thu,10:30,12:00,A1-304.2
+E238,Artificial Intelligence,Lecture,Dr. Ihtisham Ali,BSDS-F25 Blue,1,3,1.5,Classroom,Thu,10:30,12:00,C1-B07
+E239,Big Data Management and Processing,Lecture,Ms. Javeria Naz,BSCS-F23 Green,1,3,1.5,Classroom,Thu,10:30,12:00,A2-111
+E240,Cloud Computing,Lecture,Mr. Usman Nawaz,BSAI-S24 Blue,1,3,1.5,Classroom,Thu,10:30,12:00,A2-108
+E241,Compiler Construction,Lecture,Dr. Inayat Khan,BSCS-F24 Yellow,1,3,1.5,Classroom,Thu,10:30,12:00,A2-102
+E242,Computer Organization & Assembly Language,Lecture,Dr. Muhammad Ejaz Khan,BSCYS-F24 Blue;BSCYS-F24 Green,2,3,1.5,Lecture Theatre,Thu,10:30,12:00,C2-(LT)
+E243,Data Structures & Algorithms,Lecture,Mr. Aamir Malik,BSCYS-F25 Green,1,3,1.5,Classroom,Thu,10:30,12:00,A1-304.3
+E244,Deep Learning,Lecture,Dr. Arshad Iqbal,BSSE-F23 Green;BSSE-S23,2,3,1.5,Classroom,Thu,10:30,12:00,C1-B05
+E245,Differential Equations,Lecture,Dr. Jamil Ahmed,BSAI-F24 Red;BSAI-F24 Yellow,2,3,1.5,Lecture Theatre,Thu,10:30,12:00,A1-207(LT)
+E246,Digital Logic Design,Lecture,Dr. Inam Ullah,BSAI-F25 Red,1,3,1.5,Classroom,Thu,10:30,12:00,A1-304.1
+E247,Fundamentals of ICT Lab,Lab,Mr. Muhammad Hassan,BSSE-F26 Green,1,5,2.5,Computer Lab,Thu,10:30,13:00,C2-8CL
+E248,Information Security,Lecture,Dr. Rizwan Akhtar,BSAI-F23 Green,1,3,1.5,Classroom,Thu,10:30,12:00,C1-B02
+E249,Introduction to Cyber Security,Lecture,Dr. Wajahat Ali,BSCYS-F26 Green,1,3,1.5,Classroom,Thu,10:30,12:00,A2-105
+E250,Network Security,Lecture,Dr. Abdul Waheed Khan,BSCYS-F23 Blue;BSCYS-F23 Green,2,4,2.0,Classroom,Thu,10:30,12:30,C1-B01
+E251,Quantitative Reasoning-I,Lecture,Ms. Naima Bashir,BSCYS-F26 Blue,1,3,1.5,Classroom,Thu,10:30,12:00,A1-306.1
+E252,Programming Fundamentals,Lecture,Ms. Iqra Kanwal,BSAI-F26 Yellow,1,3,1.5,Classroom,Thu,11:00,12:30,A1-306.2
+E253,Software Project Management,Lecture,Dr. Musadaq Mansoor,BSSE-F23 Blue,1,3,1.5,Classroom,Thu,11:00,12:30,C1-B04
+E254,Understanding of Quran-I,Lecture,Dr. Usman Ali Khan,BSAI-F26 Blue;BSAI-F26 Green,2,4,2.0,Lecture Theatre,Thu,11:00,13:00,A1-307(LT)
+E255,Applied Physics,Lecture,Dr. Anique Ahmed,BSCS-F26 Blue,1,3,1.5,Classroom,Thu,11:30,13:00,A1-206
+E256,Applied Physics Lab,Lab,Mr. Behzad Gull,BSCS-F26 Green,1,5,2.5,Physics Lab,Thu,11:30,14:00,A1-301 Phy(Lab)
+E257,Artificial Intelligence Lab,Lab,Mr. Obiadullah Miakhel,BSCS-S24,1,5,2.5,Computer Lab,Thu,11:30,14:00,A2-305 CL
+E258,Digital Logic Design Lab,Lab,Ms. Sabahat Rahim,BSAI-F25 Blue,1,5,2.5,DLD Lab,Thu,11:30,14:00,A2-304 DLD(Lab)
+E259,Fundamentals of ICT Lab,Lab,Ms. Uttam Jamshed,BSSE-F26 Blue,1,5,2.5,Computer Lab,Thu,11:30,14:00,C2-7CL
+E260,Numerical Computations Lab,Lab,Ms. Zawish Noor,BSCS-F24 Green,1,5,2.5,Computer Lab,Thu,11:30,14:00,C2-5CL
+E261,Parallel and Distributed Computing Lab,Lab,Mr. Muddasar Yasin,BSAI-F23 Blue,1,5,2.5,Computer Lab,Thu,11:30,14:00,C2-2CL
+E262,Programming for Artificial Intelligence Lab,Lab,Mr. Nafees Ahmed,BSAI-F25 Yellow,1,5,2.5,Computer Lab,Thu,11:30,14:00,C2-1CL
+E263,Artificial Intelligence,Lecture,Mr. Usama Ahmed Khan,BSCYS-F25 Red,1,3,1.5,Classroom,Thu,12:00,13:30,A2-105
+E264,Artificial Intelligence Lab,Lab,Mr. Attique Ahmed,BSCYS-F25 Green,1,5,2.5,Computer Lab,Thu,12:00,14:30,C2-3CL
+E265,Big Data Management and Processing,Lecture,Ms. Isra Zafat,BSAI-F24 Yellow,1,3,1.5,Classroom,Thu,12:00,13:30,A1-205
+E266,Cloud Computing,Lecture,Ms. Nawal Khan,BSCS-F24 Yellow,1,3,1.5,Classroom,Thu,12:00,13:30,A1-304.3
+E267,Data Structures & Algorithms,Lecture,Ms. Mahnoor,BSAI-F25 Red,1,3,1.5,Classroom,Thu,12:00,13:30,A2-102
+E268,Design and Analysis of Algorithms,Lecture,Mr. Assad Ali,BSCYS-F24 Blue,1,3,1.5,Classroom,Thu,12:00,13:30,A1-304.1
+E269,Linear Algebra,Lecture,Dr. Ihteram Ali,BSCS-F24 Red,1,3,1.5,Classroom,Thu,12:00,13:30,C1-B05
+E270,Machine Learning Lab,Lab,Ms. Omama Sajid,BSAI-F24 Orange,1,5,2.5,Computer Lab,Thu,12:00,14:30,A1-CL
+E271,Mobile Application Development,Lecture,Ms. Maria Bibi,BSSE-F24 Blue,1,3,1.5,Classroom,Thu,12:00,13:30,A2-112
+E272,Natural Language Processing,Lecture,Dr. Arslan Ali Raza,BSAI-F23 Green,1,4,2.0,Classroom,Thu,12:00,14:00,C1-B08
+E273,Natural Language Processing Lab,Lab,Mr. Ishaq Farid,BSAI-F23 Red,1,5,2.5,Computer Lab,Thu,12:00,14:30,C2-4CL
+E274,Pakistan Studies,Online,Dr. Touqeer Akhtar Nasir,BSCYS-F26 Blue;BSCYS-F26 Green,2,2,1.0,Online,Thu,12:00,13:00,Online 6
+E275,Parallel and Distributed Computing,Lecture,Dr. Inayat Khan,BSAI-F23 Yellow,1,4,2.0,Classroom,Thu,12:00,14:00,C1-B07
+E276,Probability and Statistics,Lecture,Ms. Tayyaba Shaukat,BSCS-F25 Blue,1,3,1.5,Classroom,Thu,12:00,13:30,C1-B06
+E277,Software Engineering,Lecture,Ms. Maleeha Khalid,BSSE-F25 Green,1,3,1.5,Classroom,Thu,12:00,13:30,C1-B02
+E278,Computer Networks,Lecture,Mr. Tariq Khan,BSAI-F24 Red,1,3,1.5,Classroom,Thu,12:30,14:00,A1-304.2
+E279,Data Structures & Algorithms,Lecture,Mr. Shahzad Hassan,BSDS-F25 Blue,1,3,1.5,Classroom,Thu,12:30,14:00,A1-306.1
+E280,Deep Learning,Lecture,Ms. Rameesha Zia,BSCS-F23 Blue,1,3,1.5,Lecture Theatre,Thu,12:30,14:00,C2-(LT)
+E281,Digital Logic Design,Lecture,Engr. Haris Khan,BSCS-F25 Green,1,3,1.5,Classroom,Thu,12:30,14:00,A1-304.4
+E282,Human Computer Interaction,Lecture,Ms. Zainab Tahir,BSSE-F24 Red,1,3,1.5,Classroom,Thu,12:30,14:00,A2-103
+E283,Introduction to Data Science,Lecture,Mr. Salman Javed,BSDS-F25 Green,1,4,2.0,Classroom,Thu,12:30,14:30,C1-B01
+E284,Machine Learning for Structured Data,Lecture,Dr. Muhammad Shahid Iqbal Malik,BSSE-F24 Green,1,3,1.5,Classroom,Thu,12:30,14:00,C1-B04
+E285,Software Engineering,Lecture,Mr. Junaid Ali Khan,BSCS-F24 Blue,1,3,1.5,Classroom,Thu,12:30,14:00,A2-108
+E286,Foundation Mathematics-1,Lecture,Ms. Naima Bashir,BSAI-F26 Blue;BSAI-F26 Green,2,3,1.5,Classroom,Thu,13:00,14:30,A2-111
+E287,Programming Fundamentals Lab,Lab,Ms. Faiza Bukhari,BSSE-F26 Green,1,5,2.5,Computer Lab,Thu,13:00,15:30,C2-8CL
+E288,Understanding of Quran-I,Lecture,Dr. Usman Ali Khan,BSCS-F26 Red;BSDS-F26,2,4,2.0,Lecture Theatre,Thu,13:00,15:00,A1-207(LT)
+E289,Applied Physics,Lecture,Mr. Syed Ahsan Ali Shah,BSAI-F26 Yellow,1,3,1.5,Classroom,Thu,13:30,15:00,A1-306.2
+E290,Data Mining,Lecture,Ms. Javeria Naz,BSDS-F24,1,4,2.0,Classroom,Thu,13:30,15:30,A2-112
+E291,Software Testing Tools and Techniques,Lecture,Ms. Maleeha Khalid,BSSE-F23 Blue,1,3,1.5,Classroom,Thu,13:30,15:00,C1-B02
+E292,Applied Physics,Lecture,Dr. Anique Ahmed,BSCS-F26 Green,1,3,1.5,Classroom,Thu,14:00,15:30,A1-304.1
+E293,Computer Networks,Lecture,Mr. Tariq Khan,BSSE-F24 Red,1,3,1.5,Classroom,Thu,14:00,15:30,A1-304.3
+E294,Data Structures & Algorithms Lab,Lab,Mr. Muddasar Yasin,BSAI-F25 Yellow,1,5,2.5,Computer Lab,Thu,14:00,16:30,C2-2CL
+E295,Design and Analysis of Algorithms,Lecture,Dr. Huma Ayub Vine,BSAI-F24 Green,1,3,1.5,Classroom,Thu,14:00,15:30,A1-304.4
+E296,Information Assurance,Lecture,Mr. Suleman Saboor,BSCYS-F24 Blue,1,3,1.5,Classroom,Thu,14:00,15:30,A1-304.2
+E297,Linear Algebra,Lecture,Ms. Maryam Kousar,BSAI-F24 Red,1,3,1.5,Classroom,Thu,14:00,15:30,C1-B05
+E298,Linear Algebra,Lecture,Dr. Ihteram Ali,BSCS-F24 Green,1,3,1.5,Classroom,Thu,14:00,15:30,A2-102
+E299,Machine Learning,Lecture,Ms. Rameesha Zia,BSAI-F24 Yellow,1,4,2.0,Classroom,Thu,14:00,16:00,A2-103
+E300,Natural Language Processing,Lecture,Dr. Arslan Ali Raza,BSCS-F23 Green,1,4,2.0,Classroom,Thu,14:00,16:00,C1-B08
+E301,Programming Fundamentals,Lecture,Mr. Muhammad Hamza,BSCYS-F26 Green,1,3,1.5,Classroom,Thu,14:00,15:30,A1-205
+E302,Programming Fundamentals,Lecture,Mr. Syed Saqlain Hassan,BSSE-F26 Blue,1,3,1.5,Classroom,Thu,14:00,15:30,A1-206
+E303,Programming for Artificial Intelligence Lab,Lab,Mr. Nafees Ahmed,BSAI-F25 Red,1,5,2.5,Computer Lab,Thu,14:00,16:30,C2-7CL
+E304,Software Engineering,Lecture,Mr. Junaid Ali Khan,BSCS-F24 Blue,1,3,1.5,Classroom,Thu,14:00,15:30,A2-105
+E305,Software Engineering,Lecture,Dr. Israr ur Rehman,BSCS-F24 Red,1,3,1.5,Classroom,Thu,14:00,15:30,A1-306.1
+E306,Software Project Management,Lecture,Dr. Musadaq Mansoor,BSSE-F23 Green,1,3,1.5,Lecture Theatre,Thu,14:00,15:30,C2-(LT)
+E307,Theory of Programming Languages,Lecture,Mr. Shahzad Hassan,BSCS-S24,1,3,1.5,Classroom,Thu,14:00,15:30,C1-B06
+E308,Applied Physics Lab,Lab,Ms. Muntaha Faisal,BSAI-F26 Blue,1,5,2.5,Physics Lab,Thu,14:30,17:00,A1-301 Phy(Lab)
+E309,Computer Networks Lab,Lab,Ms. Uttam Jamshed,BSAI-F24 Orange,1,5,2.5,Computer Lab,Thu,14:30,17:00,C2-5CL
+E310,Computer Vision Lab,Lab,Ms. Shakeela Shaheen,BSAI-F23 Red,1,5,2.5,Computer Lab,Thu,14:30,17:00,B1-305 CL
+E311,Data Structures & Algorithms Lab,Lab,Ms. Inshira Hassan,BSAI-F25 Blue,1,5,2.5,Computer Lab,Thu,14:30,17:00,C2-4CL
+E312,Data Structures & Algorithms Lab,Lab,Ms. Anum Hafeez,BSDS-F25 Blue,1,5,2.5,Computer Lab,Thu,14:30,17:00,A2-302 CL
+E313,Digital Image Processing,Lecture,Mr. Assad Ali,BSAI-S24 Blue,1,3,1.5,Classroom,Thu,14:30,16:00,A2-111
+E314,Digital Logic Design Lab,Lab,Mr. Yaseen Khan,BSCS-F25 Green,1,5,2.5,DLD Lab,Thu,14:30,17:00,A2-304 DLD(Lab)
+E315,Introduction to Data Science Lab,Lab,Ms. Ilsa Sheraz,BSDS-F25 Green,1,5,2.5,Computer Lab,Thu,14:30,17:00,C2-1CL
+E316,Natural Language Processing,Lecture,Dr. Ali Nawaz,BSDS-F23;BSDS-S23,2,4,2.0,Classroom,Thu,14:30,16:30,C1-B04
+E317,Natural Language Processing Lab,Lab,Mr. Ishaq Farid,BSAI-F23 Yellow,1,5,2.5,Computer Lab,Thu,14:30,17:00,A1-CL
+E318,UI/UX Design,Lecture,Ms. Zainab Tahir,BSCS-F23 Red,1,3,1.5,Classroom,Thu,14:30,16:00,C1-B07
+E319,Applied Physics,Lecture,Mr. Syed Ahsan Ali Shah,BSCS-F26 Red,1,3,1.5,Classroom,Thu,15:00,16:30,A1-306.2
+E320,Digital Logic Design,Lecture,Engr. Haris Khan,BSAI-F25 Orange,1,3,1.5,Classroom,Thu,15:00,16:30,A2-108
+E321,Professional Ethics,Lecture,Mr. Faraz Ali Shah,BSCYS-F25 Blue;BSCYS-F25 Green,2,4,2.0,Lecture Theatre,Thu,15:00,17:00,A1-307(LT)
+E322,Understanding of Quran-I,Lecture,Dr. Usman Ali Khan,BSAI-F26 Red;BSAI-F26 Yellow,2,4,2.0,Lecture Theatre,Thu,15:00,17:00,A1-207(LT)
+E323,Applied Physics,Lecture,Dr. Anique Ahmed,BSCS-F26 Green,1,3,1.5,Classroom,Thu,15:30,17:00,A1-304.1
+E324,Artificial Intelligence,Lecture,Mr. Usama Ahmed Khan,BSCS-S24,1,3,1.5,Classroom,Thu,15:30,17:00,A2-102
+E325,Business Process Engineering,Lecture,Mr. Salman Javed,BSSE-F25 Blue,1,3,1.5,Classroom,Thu,15:30,17:00,A2-105
+E326,Cloud Computing,Lecture,Ms. Nawal Khan,BSCS-F24 Red,1,3,1.5,Classroom,Thu,15:30,17:00,A1-304.4
+E327,Design and Analysis of Algorithms,Lecture,Dr. Huma Ayub Vine,BSCS-F24 Blue,1,3,1.5,Classroom,Thu,15:30,17:00,A1-304.2
+E328,Differential Equations,Lecture,Dr. Jamil Ahmed,BSAI-F24 Blue;BSAI-F24 Green,2,3,1.5,Lecture Theatre,Thu,15:30,17:00,C2-(LT)
+E329,Discrete Structures,Lecture,Dr. Zia ud Din,BSSE-F26 Blue,1,3,1.5,Classroom,Thu,15:30,17:00,A1-304.3
+E330,Information Assurance,Lecture,Mr. Suleman Saboor,BSCYS-F24 Green,1,3,1.5,Classroom,Thu,15:30,17:00,C1-B01
+E331,Linear Algebra,Lecture,Ms. Maryam Kousar,BSAI-F24 Red,1,3,1.5,Classroom,Thu,15:30,17:00,A2-112
+E332,Machine Learning for Structured Data,Lecture,Dr. Muhammad Shahid Iqbal Malik,BSSE-F24 Red,1,3,1.5,Classroom,Thu,15:30,17:00,C1-B02
+E333,Programming Fundamentals,Lecture,Mr. Muhammad Hamza,BSCYS-F26 Blue,1,3,1.5,Classroom,Thu,15:30,17:00,A1-205
+E334,Programming Fundamentals,Lecture,Mr. Syed Saqlain Hassan,BSSE-F26 Green,1,3,1.5,Classroom,Thu,15:30,17:00,A1-206
+E335,Software Engineering,Lecture,Mr. Shahzad Hassan,BSCS-F24 Green,1,3,1.5,Classroom,Thu,15:30,17:00,C1-B05
+E336,Software Engineering,Lecture,Dr. Israr ur Rehman,BSCS-F24 Yellow,1,3,1.5,Classroom,Thu,15:30,17:00,A1-306.1
+E337,Artificial Intelligence,Lecture,Dr. Ihtisham Ali,BSDS-F25 Green,1,3,1.5,Classroom,Tue,09:00,10:30,C1-B02
+E338,Cloud Computing,Lecture,Ms. Nawal Khan,BSCS-F24 Green,1,3,1.5,Classroom,Tue,09:00,10:30,A1-306.2
+E339,Cloud Computing,Lecture,Mr. Umair Shah,BSSE-F24 Blue,1,3,1.5,Classroom,Tue,09:00,10:30,A2-112
+E340,Cloud Computing,Lecture,Mr. Usman Nawaz,BSSE-F24 Red,1,3,1.5,Classroom,Tue,09:00,10:30,A1-306.1
+E341,Compiler Construction,Lecture,Dr. Inayat Khan,BSCS-F24 Red,1,3,1.5,Classroom,Tue,09:00,10:30,A2-103
+E342,Computer Networks,Lecture,Mr. Tariq Khan,BSAI-F24 Red,1,3,1.5,Lecture Theatre,Tue,09:00,10:30,C2-(LT)
+E343,Computer Networks,Lecture,Dr. Adnan Iqbal,BSAI-F24 Orange,1,3,1.5,Classroom,Tue,09:00,10:30,C1-B05
+E344,Computer Organization & Assembly Language,Lecture,Dr. Muhammad Ejaz Khan,BSCYS-F24 Blue;BSCYS-F24 Green,2,3,1.5,Lecture Theatre,Tue,09:00,10:30,A1-307(LT)
+E345,Data Structures & Algorithms Lab,Lab,Mr. Osama Niazi,BSCYS-F25 Red,1,5,2.5,Computer Lab,Tue,09:00,11:30,A1-CL
+E346,Data Structures & Algorithms Lab,Lab,Ms. Omama Sajid,BSAI-F25 Red,1,5,2.5,Computer Lab,Tue,09:00,11:30,C2-5CL
+E347,Database Systems Lab,Lab,Ms. Anum Hafeez,BSCS-F25 Green,1,5,2.5,Computer Lab,Tue,09:00,11:30,C2-7CL
+E348,Digital Image Processing Lab,Lab,Mr. Khizer Hayat,BSDS-F24,1,5,2.5,Computer Lab,Tue,09:00,11:30,C2-4CL
+E349,Digital Logic Design,Lecture,Engr. Muhammad Ayaz,BSAI-F25 Blue,1,3,1.5,Classroom,Tue,09:00,10:30,A1-206
+E350,Digital Logic Design Lab,Lab,Ms. Zoya Durrani,BSAI-F25 Yellow,1,5,2.5,DLD Lab,Tue,09:00,11:30,A2-304 DLD(Lab)
+E351,English Language & Communication Skills,Lecture,Mr. Yasin Danish,BSAI-F26 Green,1,3,1.5,Classroom,Tue,09:00,10:30,A2-108
+E352,English Language & Communication Skills,Lecture,Mr. Sabir Shah,BSCS-F26 Blue,1,3,1.5,Classroom,Tue,09:00,10:30,A2-105
+E353,Formal Methods in Software Engineering,Lecture,Ms. Sonia Rafaqat,BSSE-F25 Green,1,3,1.5,Classroom,Tue,09:00,10:30,C1-B08
+E354,Full Stack Developmentt,Lecture,Dr. Ali Nawaz,BSCS-S24,1,3,1.5,Classroom,Tue,09:00,10:30,C1-B04
+E355,Fundamentals of ICT,Lecture,Ms. Iqra Kanwal,BSAI-F26 Red,1,2,1.0,Classroom,Tue,09:00,10:00,A1-304.2
+E356,Fundamentals of ICT Lab,Lab,Mr. Abdul Moiz,BSCS-F26 Red,1,5,2.5,Computer Lab,Tue,09:00,11:30,C2-2CL
+E357,Introduction to Cyber Security,Lecture,Mr. Luqman Shahzad,BSCYS-F25 Blue,1,3,1.5,Classroom,Tue,09:00,10:30,A2-111
+E358,Linear Algebra,Lecture,Dr. Zahid Khan,BSSE-F25 Blue,1,3,1.5,Classroom,Tue,09:00,10:30,C1-B07
+E359,Machine Learning for Structured Data,Lecture,Dr. Muhammad Shahid Iqbal Malik,BSSE-F24 Green,1,3,1.5,Classroom,Tue,09:00,10:30,C1-B01
+E360,Organizational Behaviour,Lecture,Ms. Fatima Shuja,BSCS-S23;BSDS-F25 Blue;BSSE-S23,3,3,1.5,Lecture Theatre,Tue,09:00,10:30,A1-207(LT)
+E361,Parallel and Distributed Computing Lab,Lab,Mr. Muddasar Yasin,BSAI-F23 Red,1,5,2.5,Computer Lab,Tue,09:00,11:30,C2-3CL
+E362,Probability and Statistics,Lecture,Ms. Fatima Imtiaz,BSAI-F25 Green,1,3,1.5,Classroom,Tue,09:00,10:30,A1-304.4
+E363,Probability and Statistics,Lecture,Mr. Jawad Ullah,BSAI-F25 Orange,1,3,1.5,Classroom,Tue,09:00,10:30,A1-304.1
+E364,Probability and Statistics,Lecture,Ms. Tayyaba Shaukat,BSCS-F25 Blue,1,3,1.5,Classroom,Tue,09:00,10:30,C1-B06
+E365,Programming Fundamentals Lab,Lab,Ms. Qandil Fatima,BSAI-F26 Blue,1,5,2.5,Computer Lab,Tue,09:00,11:30,C2-1CL
+E366,Programming Fundamentals Lab,Lab,Ms. Faiza Bukhari,BSCYS-F26 Green,1,5,2.5,Computer Lab,Tue,09:00,11:30,C2-8CL
+E367,Parallel and Distributed Computing,Lecture,Dr. M. Shoaib Khan,BSCS-F23 Red,1,4,2.0,Classroom,Tue,09:30,11:30,A2-102
+E368,UI/UX Design,Lecture,Ms. Zainab Tahir,BSCS-F23 Blue,1,3,1.5,Classroom,Tue,09:30,11:00,A1-205
+E369,Artificial Intelligence,Lecture,Dr. Arshad Iqbal,BSCYS-F25 Green,1,3,1.5,Classroom,Tue,10:30,12:00,C1-B08
+E370,Computer Networks,Lecture,Dr. Abdul Waheed Khan,BSSE-F24 Blue,1,3,1.5,Classroom,Tue,10:30,12:00,C1-B01
+E371,Computer Networks,Lecture,Mr. Tariq Khan,BSSE-F24 Red,1,3,1.5,Classroom,Tue,10:30,12:00,A1-306.1
+E372,Data Structures & Algorithms,Lecture,Ms. Mahnoor,BSAI-F25 Green,1,3,1.5,Classroom,Tue,10:30,12:00,A1-304.4
+E373,Data Structures & Algorithms,Lecture,Prof. Dr. Babar Nazir,BSCS-F25 Red,1,3,1.5,Classroom,Tue,10:30,12:00,C1-B07
+E374,Database Systems,Lecture,Dr. Muhammad Shuaib Qureshi,BSCS-F25 Blue,1,3,1.5,Classroom,Tue,10:30,12:00,C1-B02
+E375,Digital Image Processing,Lecture,Mr. Assad Ali,BSAI-S24 Green,1,3,1.5,Classroom,Tue,10:30,12:00,A2-111
+E376,Discrete Structures,Lecture,Dr. Zia ud Din,BSSE-F26 Blue,1,3,1.5,Classroom,Tue,10:30,12:00,A2-103
+E377,English Language & Communication Skills,Lecture,Mr. Sabir Shah,BSCS-F26 Blue,1,3,1.5,Classroom,Tue,10:30,12:00,A2-105
+E378,Formal Methods in Software Engineering,Lecture,Ms. Sonia Rafaqat,BSSE-F25 Green,1,3,1.5,Classroom,Tue,10:30,12:00,C1-B05
+E379,Foundation Mathematics-1,Lecture,Ms. Naima Bashir,BSAI-F26 Red;BSAI-F26 Yellow,2,3,1.5,Classroom,Tue,10:30,12:00,A1-206
+E380,Fundamentals of ICT,Lecture,Mr. Tariq Shah,BSSE-F26 Green,1,2,1.0,Classroom,Tue,10:30,11:30,A1-304.1
+E381,Information Security,Lecture,Mr. Luqman Shahzad,BSAI-F23 Blue;BSCS-S23,2,3,1.5,Classroom,Tue,10:30,12:00,A1-304.3
+E382,Introduction to Cyber Security,Lecture,Dr. Wajahat Ali,BSCYS-F26 Blue,1,3,1.5,Lecture Theatre,Tue,10:30,12:00,A1-307(LT)
+E383,Knowledge Representation and Reasoning,Lecture,Ms. Javeria Naz,BSAI-S24 Blue,1,3,1.5,Classroom,Tue,10:30,12:00,C1-B06
+E384,Linear Algebra,Lecture,Dr. Nadia Khan,BSAI-F24 Green,1,3,1.5,Classroom,Tue,10:30,12:00,A2-112
+E385,Organizational Behaviour,Lecture,Ms. Fatima Shuja,BSDS-F25 Green;BSSE-F25 Blue,2,3,1.5,Lecture Theatre,Tue,10:30,12:00,A1-207(LT)
+E386,Programming for Artificial Intelligence,Lecture,Ms. Umme Habiba,BSAI-F25 Orange,1,4,2.0,Classroom,Tue,10:30,12:30,A1-306.2
+E387,Software Re-Engineering,Lecture,Dr. Rashid Naseem,BSSE-F23 Blue;BSSE-F23 Green,2,3,1.5,Lecture Theatre,Tue,10:30,12:00,C2-(LT)
+E388,Design and Analysis of Algorithms,Lecture,Dr. Muhammad Ejaz Khan,BSCS-F24 Yellow,1,3,1.5,Classroom,Tue,11:00,12:30,C1-B04
+E389,Machine Learning,Lecture,Ms. Rameesha Zia,BSAI-F24 Orange,1,4,2.0,Classroom,Tue,11:00,13:00,A1-205
+E390,Applied Physics Lab,Lab,Mr. Behzad Gull,BSAI-F26 Green,1,5,2.5,Physics Lab,Tue,11:30,14:00,A1-301 Phy(Lab)
+E391,Computer Networks,Lecture,Mr. Umair Shah,BSDS-F23,1,3,1.5,Classroom,Tue,11:30,13:00,A1-304.2
+E392,Differential Equations,Lecture,Dr. Zahid Khan,BSCYS-F24 Green,1,3,1.5,Classroom,Tue,11:30,13:00,A2-108
+E393,Digital Logic Design Lab,Lab,Ms. Zoya Durrani,BSAI-F25 Red,1,5,2.5,DLD Lab,Tue,11:30,14:00,A2-304 DLD(Lab)
+E394,Fundamentals of ICT Lab,Lab,Ms. Inshira Hassan,BSAI-F26 Blue,1,5,2.5,Computer Lab,Tue,11:30,14:00,A1-CL
+E395,Fundamentals of ICT Lab,Lab,Ms. Laiba Shahid,BSCYS-F26 Green,1,5,2.5,Computer Lab,Tue,11:30,14:00,C2-2CL
+E396,Fundamentals of ICT Lab,Lab,Mr. Muhammad Hassan,BSDS-F26,1,5,2.5,Computer Lab,Tue,11:30,14:00,C2-3CL
+E397,Parallel and Distributed Computing Lab,Lab,Mr. Ahmed,BSCS-F23 Blue,1,5,2.5,Computer Lab,Tue,11:30,14:00,C2-1CL
+E398,Business Process Engineering,Lecture,Mr. Salman Javed,BSSE-F25 Green,1,3,1.5,Classroom,Tue,12:00,13:30,A2-103
+E399,Computer Networks Lab,Lab,Ms. Uttam Jamshed,BSCS-S24,1,5,2.5,Computer Lab,Tue,12:00,14:30,C2-4CL
+E400,Computer Vision Lab,Lab,Ms. Shakeela Shaheen,BSAI-F23 Blue,1,5,2.5,Computer Lab,Tue,12:00,14:30,C2-5CL
+E401,Data Structures & Algorithms,Lecture,Dr. Muhammad Shahid Iqbal Malik,BSAI-F25 Blue,1,3,1.5,Classroom,Tue,12:00,13:30,C1-B06
+E402,Data Structures & Algorithms,Lecture,Dr. Muhammad Shuaib Qureshi,BSCS-F25 Green,1,3,1.5,Classroom,Tue,12:00,13:30,C1-B01
+E403,Data Structures & Algorithms,Lecture,Prof. Dr. Babar Nazir,BSCS-F25 Blue,1,3,1.5,Classroom,Tue,12:00,13:30,C1-B05
+E404,Database Systems,Lecture,Dr. Wajahat Ali,BSDS-F24,1,3,1.5,Classroom,Tue,12:00,13:30,A1-304.1
+E405,Differential Equations,Lecture,Dr. Jamil Ahmed,BSAI-F24 Blue;BSAI-F24 Green,2,3,1.5,Lecture Theatre,Tue,12:00,13:30,A1-207(LT)
+E406,Fundamentals of ICT,Lecture,Mr. Tariq Shah,BSSE-F26 Blue,1,2,1.0,Classroom,Tue,12:00,13:00,A1-304.4
+E407,Human Computer Interaction,Lecture,Ms. Zainab Tahir,BSSE-F24 Green,1,3,1.5,Classroom,Tue,12:00,13:30,A1-206
+E408,Information Security,Lecture,Mr. Luqman Shahzad,BSAI-F23 Red,1,3,1.5,Classroom,Tue,12:00,13:30,A1-306.1
+E409,Machine Learning Lab,Lab,Ms. Omama Sajid,BSAI-F24 Red,1,5,2.5,Computer Lab,Tue,12:00,14:30,A2-305 CL
+E410,Natural Language Processing,Lecture,Dr. Arslan Ali Raza,BSCS-F23 Red,1,4,2.0,Lecture Theatre,Tue,12:00,14:00,C2-(LT)
+E411,Nature Inspired Computing,Lecture,Dr. Sheharyar Khan,BSAI-S24 Blue,1,3,1.5,Classroom,Tue,12:00,13:30,C1-B07
+E412,Network Security Lab,Lab,Mr. Arsalan,BSCYS-F23 Blue;BSCYS-F23 Green,2,5,2.5,Computer Lab,Tue,12:00,14:30,C2-8CL
+E413,Probability and Statistics,Lecture,Ms. Fatima Imtiaz,BSCS-F25 Red,1,3,1.5,Classroom,Tue,12:00,13:30,A2-102
+E414,Software Design and Architecture Lab,Lab,Mr. Attique Ahmed,BSSE-F24 Blue,1,5,2.5,Computer Lab,Tue,12:00,14:30,C2-7CL
+E415,Artificial Intelligence,Lecture,Dr. Ihtisham Ali,BSDS-F25 Blue,1,3,1.5,Classroom,Tue,12:30,14:00,C1-B08
+E416,Cloud Computing,Lecture,Mr. Usman Nawaz,BSSE-F24 Red,1,3,1.5,Classroom,Tue,12:30,14:00,A1-304.3
+E417,Deep Learning,Lecture,Dr. Arshad Iqbal,BSSE-F23 Green;BSSE-S23,2,3,1.5,Classroom,Tue,12:30,14:00,C1-B02
+E418,Foundation Mathematics-1,Lecture,Ms. Naima Bashir,BSAI-F26 Red;BSAI-F26 Yellow,2,3,1.5,Classroom,Tue,12:30,14:00,A2-112
+E419,Numerical Computations,Lecture,Dr. Tariq Hussain,BSCS-F24 Yellow,1,4,2.0,Classroom,Tue,12:30,14:30,A2-111
+E420,Computer Networks,Lecture,Mr. Umair Shah,BSDS-F23,1,3,1.5,Classroom,Tue,13:00,14:30,A1-306.2
+E421,Design and Analysis of Algorithms,Lecture,Dr. M. Shoaib Khan,BSCS-F24 Green,1,3,1.5,Classroom,Tue,13:00,14:30,A1-304.4
+E422,Differential Equations,Lecture,Dr. Zahid Khan,BSCYS-F24 Blue,1,3,1.5,Classroom,Tue,13:00,14:30,C1-B04
+E423,Linear Algebra,Lecture,Ms. Maryam Kousar,BSAI-F24 Orange,1,3,1.5,Classroom,Tue,13:00,14:30,A2-105
+E424,Organizational Behaviour,Lecture,Ms. Fatima Shuja,BSDS-F25 Green;BSSE-F25 Blue,2,3,1.5,Lecture Theatre,Tue,13:00,14:30,A1-307(LT)
+E425,Professional Ethics,Lecture,Mr. Zubair Khan,BSCYS-F25 Red,1,4,2.0,Classroom,Tue,13:00,15:00,A1-304.2
+E426,Digital Logic Design,Lecture,Engr. Muhammad Ayaz,BSAI-F25 Green,1,3,1.5,Classroom,Tue,13:30,15:00,A1-206
+E427,Discrete Structures,Lecture,Dr. Zia ud Din,BSSE-F26 Green,1,3,1.5,Classroom,Tue,13:30,15:00,A2-103
+E428,Linear Algebra,Lecture,Dr. Nadia Khan,BSAI-F24 Blue,1,3,1.5,Classroom,Tue,13:30,15:00,A1-304.1
+E429,Linear Algebra,Lecture,Dr. Ihteram Ali,BSCS-F24 Blue,1,3,1.5,Classroom,Tue,13:30,15:00,A1-306.1
+E430,Probability and Statistics,Lecture,Mr. Jawad Ullah,BSAI-F25 Orange,1,3,1.5,Classroom,Tue,13:30,15:00,A1-205
+E431,Probability and Statistics,Lecture,Ms. Fatima Imtiaz,BSCS-F25 Red,1,3,1.5,Classroom,Tue,13:30,15:00,A2-108
+E432,Programming Fundamentals,Lecture,Ms. Isra Zafat,BSCS-F26 Red,1,3,1.5,Classroom,Tue,13:30,15:00,A2-102
+E433,Applied Physics,Lecture,Mr. Syed Ahsan Ali Shah,BSAI-F26 Red,1,3,1.5,Lecture Theatre,Tue,14:00,15:30,A1-207(LT)
+E434,Applied Physics Lab,Lab,Mr. Behzad Gull,BSCS-F26 Blue,1,5,2.5,Physics Lab,Tue,14:00,16:30,A1-301 Phy(Lab)
+E435,Applied Statistics,Lecture,Ms. Tayyaba Shaukat,BSDS-F25 Blue,1,3,1.5,Classroom,Tue,14:00,15:30,C1-B05
+E436,Computer Networks Lab,Lab,Mr. Ahsan Naseer,BSSE-F24 Green,1,5,2.5,Computer Lab,Tue,14:00,16:30,C2-2CL
+E437,Data Structures & Algorithms Lab,Lab,Mr. Abdul Moiz,BSCYS-F25 Green,1,5,2.5,Computer Lab,Tue,14:00,16:30,C2-3CL
+E438,Fundamentals of ICT,Lecture,Mr. Salman Javed,BSDS-F26,1,2,1.0,Classroom,Tue,14:00,15:00,A2-112
+E439,Knowledge Representation and Reasoning,Lecture,Ms. Javeria Naz,BSAI-S24 Green,1,3,1.5,Lecture Theatre,Tue,14:00,15:30,C2-(LT)
+E440,Natural Language Processing,Lecture,Mr. Usama Ahmed Khan,BSAI-F23 Red,1,4,2.0,Classroom,Tue,14:00,16:00,C1-B02
+E441,Programming Fundamentals,Lecture,Mr. Syed Saqlain Hassan,BSAI-F26 Green,1,3,1.5,Classroom,Tue,14:00,15:30,A1-304.3
+E442,Software Testing Tools and Techniques,Lecture,Ms. Maleeha Khalid,BSSE-F23 Green,1,3,1.5,Classroom,Tue,14:00,15:30,C1-B01
+E443,Computer Organization & Assembly Language Lab,Lab,Ms. Zawish Noor,BSCYS-F24 Blue,1,5,2.5,Computer Lab,Tue,14:30,17:00,A1-CL
+E444,Computer Vision Lab,Lab,Ms. Shakeela Shaheen,BSAI-F23 Yellow,1,5,2.5,Computer Lab,Tue,14:30,17:00,C2-8CL
+E445,Data Structures & Algorithms Lab,Lab,Mr. Obiadullah Miakhel,BSDS-F25 Green,1,5,2.5,Computer Lab,Tue,14:30,17:00,C2-7CL
+E446,Digital Image Processing Lab,Lab,Mr. Khizer Hayat,BSAI-S24 Blue,1,5,2.5,Computer Lab,Tue,14:30,17:00,C2-5CL
+E447,Fundamentals of ICT,Lecture,Ms. Iqra Kanwal,BSAI-F26 Blue,1,2,1.0,Classroom,Tue,14:30,15:30,A2-105
+E448,Fundamentals of ICT Lab,Lab,Ms. Laiba Shahid,BSCYS-F26 Blue,1,5,2.5,Computer Lab,Tue,14:30,17:00,C2-4CL
+E449,Human Computer Interaction,Lecture,Ms. Zainab Tahir,BSSE-F24 Red,1,3,1.5,Classroom,Tue,14:30,16:00,A1-304.4
+E450,Linear Algebra,Lecture,Dr. Zahid Khan,BSSE-F25 Blue,1,3,1.5,Classroom,Tue,14:30,16:00,C1-B07
+E451,Linear Algebra,Lecture,Ms. Maryam Kousar,BSAI-F24 Yellow,1,3,1.5,Classroom,Tue,14:30,16:00,A2-111
+E452,Natural Language Processing,Lecture,Dr. Arslan Ali Raza,BSCS-F23 Blue,1,4,2.0,Classroom,Tue,14:30,16:30,C1-B04
+E453,Natural Language Processing Lab,Lab,Mr. Ishaq Farid,BSCS-F23 Green,1,5,2.5,Computer Lab,Tue,14:30,17:00,C2-1CL
+E454,Cloud Computing,Lecture,Mr. Umair Shah,BSSE-F24 Blue,1,3,1.5,Classroom,Tue,15:00,16:30,A2-112
+E455,Compiler Construction,Lecture,Dr. Inayat Khan,BSCS-F24 Yellow,1,3,1.5,Classroom,Tue,15:00,16:30,A1-304.2
+E456,Differential Equations,Lecture,Dr. Nadia Khan,BSDS-F24,1,3,1.5,Classroom,Tue,15:00,16:30,C1-B06
+E457,Machine Learning,Lecture,Dr. Abid Ali,BSAI-F24 Blue,1,4,2.0,Classroom,Tue,15:00,17:00,A1-206
+E458,Numerical Computations,Lecture,Dr. Tariq Hussain,BSCS-F24 Red,1,4,2.0,Classroom,Tue,15:00,17:00,C1-B08
+E459,Probability and Statistics,Lecture,Ms. Fatima Imtiaz,BSAI-F25 Green,1,3,1.5,Classroom,Tue,15:00,16:30,A2-102
+E460,Professional Ethics,Lecture,Dr. Asif TVF,BSAI-F25 Orange;BSCS-F25 Green,2,4,2.0,Lecture Theatre,Tue,15:00,17:00,A1-307(LT)
+E461,Professional Ethics,Lecture,Mr. Zubair Khan,BSCS-F25 Blue;BSCS-F25 Red,2,4,2.0,Classroom,Tue,15:00,17:00,A2-103
+E462,Technical & Business Writing,Lecture,Mr. Yasin Danish,BSCYS-F25 Blue,1,3,1.5,Classroom,Tue,15:00,16:30,A1-306.1
+E463,Applied Physics,Lecture,Mr. Syed Ahsan Ali Shah,BSAI-F26 Yellow,1,3,1.5,Classroom,Tue,15:30,17:00,A2-105
+E464,Big Data Management and Processing,Lecture,Ms. Javeria Naz,BSCS-F23 Red,1,3,1.5,Classroom,Tue,15:30,17:00,C1-B01
+E465,Deep Learning,Lecture,Dr. Ali Nawaz,BSAI-S24 Green,1,3,1.5,Classroom,Tue,15:30,17:00,A1-306.2
+E466,English Language & Communication Skills,Lecture,Dr. Uzma Khalil,BSCYS-F26 Green,1,3,1.5,Classroom,Tue,15:30,17:00,A2-108
+E467,Foundation Mathematics-1,Lecture,Ms. Naima Bashir,BSAI-F26 Blue;BSAI-F26 Green,2,3,1.5,Classroom,Tue,15:30,17:00,A1-304.3
+E468,Linear Algebra,Lecture,Dr. Ihteram Ali,BSCS-F24 Blue,1,3,1.5,Classroom,Tue,15:30,17:00,C1-B05
+E469,Organizational Behaviour,Lecture,Ms. Fatima Shuja,BSCS-S23;BSDS-F25 Blue;BSSE-S23,3,3,1.5,Lecture Theatre,Tue,15:30,17:00,A1-207(LT)
+E470,Probability and Statistics,Lecture,Mr. Jawad Ullah,BSAI-F25 Yellow,1,3,1.5,Classroom,Tue,15:30,17:00,A1-205
+E471,Programming Fundamentals,Lecture,Mr. Syed Saqlain Hassan,BSSE-F26 Blue,1,3,1.5,Classroom,Tue,15:30,17:00,A1-304.1
+E472,Technical & Business Writing,Lecture,Mr. Rizwan,BSCYS-F25 Red,1,3,1.5,Lecture Theatre,Tue,15:30,17:00,C2-(LT)
+E473,Artificial Intelligence Lab,Lab,Mr. Attique Ahmed,BSCYS-F25 Blue,1,5,2.5,Computer Lab,Wed,09:00,11:30,C2-7CL
+E474,Artificial Intelligence Lab,Lab,Mr. Obiadullah Miakhel,BSDS-F25 Green,1,5,2.5,Computer Lab,Wed,09:00,11:30,C2-8CL
+E475,Business Process Engineering,Lecture,Mr. Salman Javed,BSSE-F25 Green,1,3,1.5,Classroom,Wed,09:00,10:30,A2-103
+E476,Cloud Computing,Lecture,Ms. Nawal Khan,BSCS-F24 Red,1,3,1.5,Classroom,Wed,09:00,10:30,A1-306.2
+E477,Computer Networks Lab,Lab,Mr. Ahsan Naseer,BSAI-F24 Red,1,5,2.5,Computer Lab,Wed,09:00,11:30,C2-1CL
+E478,Data Structures & Algorithms Lab,Lab,Mr. Muddasar Yasin,BSAI-F25 Orange,1,5,2.5,Computer Lab,Wed,09:00,11:30,C2-2CL
+E479,Data Structures & Algorithms Lab,Lab,Mr. Osama Niazi,BSSE-F25 Blue,1,5,2.5,Computer Lab,Wed,09:00,11:30,A1-CL
+E480,Deep Learning,Lecture,Ms. Rameesha Zia,BSSE-F23 Blue,1,3,1.5,Classroom,Wed,09:00,10:30,A1-206
+E481,Differential Equations,Lecture,Dr. Zahid Khan,BSCYS-F24 Blue,1,3,1.5,Classroom,Wed,09:00,10:30,C1-B04
+E482,Digital Logic Design,Lecture,Engr. Yousaf Ali,BSAI-F25 Yellow,1,3,1.5,Classroom,Wed,09:00,10:30,A1-205
+E483,Digital Logic Design Lab,Lab,Mr. Ibrahim Qureshi,BSCS-F25 Blue,1,5,2.5,DLD Lab,Wed,09:00,11:30,A2-304 DLD(Lab)
+E484,Discrete Structures,Lecture,Dr. Zia ud Din,BSSE-F26 Green,1,3,1.5,Classroom,Wed,09:00,10:30,C1-B05
+E485,English Language & Communication Skills,Lecture,Mr. Adeel Ashraf,BSAI-F26 Yellow,1,3,1.5,Classroom,Wed,09:00,10:30,A1-304.1
+E486,English Language & Communication Skills,Lecture,Mr. Yasin Danish,BSCYS-F26 Blue,1,3,1.5,Lecture Theatre,Wed,09:00,10:30,C2-(LT)
+E487,Foundation Mathematics-1,Lecture,Ms. Aneela Bibi,BSCS-F26 Blue;BSCS-F26 Green;BSCS-F26 Red,3,3,1.5,Classroom,Wed,09:00,10:30,C1-B01
+E488,Full Stack Developmentt,Lecture,Dr. Ali Nawaz,BSCS-S24,1,3,1.5,Classroom,Wed,09:00,10:30,A1-304.3
+E489,Human Computer Interaction,Lecture,Ms. Zainab Tahir,BSSE-F24 Blue,1,3,1.5,Classroom,Wed,09:00,10:30,A1-304.2
+E490,Information Security,Lecture,Mr. Luqman Shahzad,BSAI-F23 Yellow,1,3,1.5,Classroom,Wed,09:00,10:30,A2-108
+E491,Intellectual Property Law,Lecture,Adv. Aziz Ahmad Khan,BSCYS-F23 Blue;BSCYS-F23 Green;BSDS-F23;BSSE-S23,4,3,1.5,Lecture Theatre,Wed,09:00,10:30,A1-207(LT)
+E492,Introduction to Cyber Security,Lecture,Ms. Ayesha Irshad,BSCYS-F24 Green,1,3,1.5,Classroom,Wed,09:00,10:30,C1-B02
+E493,Linear Algebra,Lecture,Ms. Maryam Kousar,BSCS-F24 Yellow,1,3,1.5,Classroom,Wed,09:00,10:30,C1-B08
+E494,Machine Learning Lab,Lab,Ms. Omama Sajid,BSAI-F24 Yellow,1,5,2.5,Computer Lab,Wed,09:00,11:30,C2-4CL
+E495,Nature Inspired Computing,Lecture,Dr. Sheharyar Khan,BSAI-S24 Green,1,3,1.5,Lecture Theatre,Wed,09:00,10:30,A1-307(LT)
+E496,Professional Ethics,Lecture,Mr. Zubair Khan,BSAI-S23;BSCS-S23;BSDS-S23,3,3,1.5,Classroom,Wed,09:00,10:30,C1-B06
+E497,Programming Fundamentals,Lecture,Ms. Isra Zafat,BSAI-F26 Blue,1,3,1.5,Classroom,Wed,09:00,10:30,A2-112
+E498,Programming Fundamentals Lab,Lab,Ms. Qandil Fatima,BSSE-F26 Blue,1,5,2.5,Computer Lab,Wed,09:00,11:30,C2-5CL
+E499,Programming for Artificial Intelligence,Lecture,Ms. Umme Habiba,BSAI-F25 Blue,1,4,2.0,Classroom,Wed,09:00,11:00,A2-111
+E500,Programming for Artificial Intelligence Lab,Lab,Mr. Nafees Ahmed,BSAI-F25 Green,1,5,2.5,Computer Lab,Wed,09:00,11:30,C2-3CL
+E501,Software Testing Tools and Techniques,Lecture,Ms. Maleeha Khalid,BSSE-F23 Green,1,3,1.5,Classroom,Wed,09:00,10:30,A2-102
+E502,Data Structures & Algorithms,Lecture,Ms. Mahnoor,BSAI-F25 Red,1,3,1.5,Classroom,Wed,09:30,11:00,A1-306.1
+E503,Digital Image Processing,Lecture,Mr. Assad Ali,BSAI-S24 Blue,1,3,1.5,Classroom,Wed,09:30,11:00,A2-105
+E504,Machine Learning for Structured Data,Lecture,Dr. Muhammad Shahid Iqbal Malik,BSSE-F24 Red,1,3,1.5,Classroom,Wed,09:30,11:00,C1-B07
+E505,Database Systems,Lecture,Dr. Wajahat Ali,BSDS-F24,1,3,1.5,Classroom,Wed,10:00,11:30,A1-304.4
+E506,Cloud Computing,Lecture,Mr. Usman Nawaz,BSSE-F24 Green,1,3,1.5,Classroom,Wed,10:30,12:00,A1-206
+E507,Data Structures & Algorithms,Lecture,Mr. Aamir Malik,BSAI-F25 Yellow,1,3,1.5,Classroom,Wed,10:30,12:00,A2-103
+E508,Database Systems,Lecture,Dr. Musadaq Mansoor,BSCS-F25 Green,1,3,1.5,Classroom,Wed,10:30,12:00,C1-B01
+E509,Design and Analysis of Algorithms,Lecture,Dr. M. Shoaib Khan,BSCS-F24 Red,1,3,1.5,Classroom,Wed,10:30,12:00,A1-306.2
+E510,English Language & Communication Skills,Lecture,Mr. Yasin Danish,BSAI-F26 Blue,1,3,1.5,Classroom,Wed,10:30,12:00,A1-304.2
+E511,English Language & Communication Skills,Lecture,Mr. Adeel Ashraf,BSAI-F26 Yellow,1,3,1.5,Classroom,Wed,10:30,12:00,A1-205
+E512,Information Security,Lecture,Mr. Luqman Shahzad,BSAI-F23 Yellow,1,3,1.5,Classroom,Wed,10:30,12:00,A2-108
+E513,Intellectual Property Law,Lecture,Adv. Aziz Ahmad Khan,BSCYS-F23 Blue;BSCYS-F23 Green;BSDS-F23;BSSE-S23,4,3,1.5,Lecture Theatre,Wed,10:30,12:00,A1-207(LT)
+E514,Introduction to Cyber Security,Lecture,Dr. Rizwan Akhtar,BSCYS-F25 Green,1,3,1.5,Classroom,Wed,10:30,12:00,C1-B08
+E515,Knowledge Representation and Reasoning,Lecture,Ms. Javeria Naz,BSAI-S24 Green,1,3,1.5,Classroom,Wed,10:30,12:00,A1-304.3
+E516,Organizational Behaviour,Lecture,Mr. Zubair Khan,BSAI-S23;BSDS-S23;BSSE-F25 Green,3,3,1.5,Classroom,Wed,10:30,12:00,C1-B06
+E517,Parallel and Distributed Computing,Lecture,Prof. Dr. Babar Nazir,BSCS-F23 Green,1,4,2.0,Classroom,Wed,10:30,12:30,C1-B05
+E518,Programming Fundamentals,Lecture,Ms. Isra Zafat,BSDS-F26,1,3,1.5,Classroom,Wed,10:30,12:00,A2-112
+E519,Quantitative Reasoning-I,Lecture,Ms. Naima Bashir,BSCYS-F26 Blue,1,3,1.5,Classroom,Wed,10:30,12:00,C1-B04
+E520,Fundamentals of ICT,Lecture,Ms. Iqra Kanwal,BSCS-F26 Green,1,2,1.0,Classroom,Wed,11:00,12:00,A1-306.1
+E521,Programming for Artificial Intelligence,Lecture,Ms. Umme Habiba,BSAI-F25 Red,1,4,2.0,Classroom,Wed,11:00,13:00,A2-111
+E522,Software Design and Architecture,Lecture,Dr. Nabeel Ahmed,BSSE-F24 Red,1,4,2.0,Classroom,Wed,11:00,13:00,A2-102
+E523,Applied Physics Lab,Lab,Ms. Muntaha Faisal,BSCS-F26 Red,1,5,2.5,Physics Lab,Wed,11:30,14:00,A1-301 Phy(Lab)
+E524,Business Process Engineering,Lecture,Mr. Salman Javed,BSSE-F25 Blue,1,3,1.5,Classroom,Wed,11:30,13:00,A1-304.1
+E525,Computer Networks Lab,Lab,Mr. Ahsan Naseer,BSAI-F24 Blue,1,5,2.5,Computer Lab,Wed,11:30,14:00,C2-7CL
+E526,Computer Vision Lab,Lab,Mr. Talal Khan,BSAI-F23 Green,1,5,2.5,Computer Lab,Wed,11:30,14:00,C2-4CL
+E527,Data Structures & Algorithms,Lecture,Ms. Mahnoor,BSAI-F25 Green,1,3,1.5,Classroom,Wed,11:30,13:00,C1-B02
+E528,Data Structures & Algorithms Lab,Lab,Mr. Abdul Moiz,BSCS-F25 Red,1,5,2.5,Computer Lab,Wed,11:30,14:00,C2-3CL
+E529,Design and Analysis of Algorithms,Lecture,Mr. Assad Ali,BSCYS-F24 Green,1,3,1.5,Classroom,Wed,11:30,13:00,A1-304.4
+E530,Entrepreneurship,Lecture,Mr. Muhammad Younus,BSSE-F26 Blue;BSSE-F26 Green,2,3,1.5,Lecture Theatre,Wed,11:30,13:00,C2-(LT)
+E531,Fundamentals of ICT Lab,Lab,Ms. Inshira Hassan,BSAI-F26 Green,1,5,2.5,Computer Lab,Wed,11:30,14:00,C2-2CL
+E532,Introduction to Cyber Security,Lecture,Dr. Wajahat Ali,BSCYS-F26 Green,1,3,1.5,Lecture Theatre,Wed,11:30,13:00,A1-307(LT)
+E533,Natural Language Processing Lab,Lab,Mr. Ishaq Farid,BSCS-F23 Blue,1,5,2.5,Computer Lab,Wed,11:30,14:00,A1-CL
+E534,Nature Inspired Computing,Lecture,Dr. Sheharyar Khan,BSAI-S24 Blue,1,3,1.5,Classroom,Wed,11:30,13:00,A2-105
+E535,Numerical Computations,Lecture,Dr. Tariq Hussain,BSCS-F24 Green,1,4,2.0,Classroom,Wed,11:30,13:30,C1-B07
+E536,Numerical Computations Lab,Lab,Ms. Zawish Noor,BSCS-F24 Yellow,1,5,2.5,Computer Lab,Wed,11:30,14:00,C2-5CL
+E537,Parallel and Distributed Computing Lab,Lab,Mr. Ahmed,BSCYS-F24 Blue,1,5,2.5,Computer Lab,Wed,11:30,14:00,C2-1CL
+E538,Artificial Intelligence,Lecture,Mr. Usama Ahmed Khan,BSCS-S24,1,3,1.5,Classroom,Wed,12:00,13:30,A2-112
+E539,Computer Networks Lab,Lab,Ms. Uttam Jamshed,BSAI-F24 Yellow,1,5,2.5,Computer Lab,Wed,12:00,14:30,C2-8CL
+E540,Data Structures & Algorithms,Lecture,Dr. Ihtisham Ali,BSDS-F25 Green,1,3,1.5,Classroom,Wed,12:00,13:30,C1-B08
+E541,Data Warehousing Lab,Lab,Ms. Ilsa Sheraz,BSDS-F23,1,5,2.5,Computer Lab,Wed,12:00,14:30,A2-305 CL
+E542,Deep Learning,Lecture,Dr. Ali Nawaz,BSAI-S24 Green,1,3,1.5,Classroom,Wed,12:00,13:30,A2-103
+E543,Differential Equations,Lecture,Dr. Nadia Khan,BSDS-F24,1,3,1.5,Classroom,Wed,12:00,13:30,A1-306.1
+E544,Digital Logic Design,Lecture,Engr. Haris Khan,BSCS-F25 Green,1,3,1.5,Classroom,Wed,12:00,13:30,C1-B04
+E545,English Language & Communication Skills,Lecture,Mr. Adeel Ashraf,BSAI-F26 Red,1,3,1.5,Classroom,Wed,12:00,13:30,A1-206
+E546,Fundamentals of ICT,Lecture,Ms. Iqra Kanwal,BSAI-F26 Yellow,1,2,1.0,Classroom,Wed,12:00,13:00,A2-108
+E547,Human Computer Interaction,Lecture,Ms. Zainab Tahir,BSSE-F24 Green,1,3,1.5,Classroom,Wed,12:00,13:30,A1-304.2
+E548,Islamic Studies,Online,Dr. Ahmed Abdullah,BSCS-F26 Blue;BSCS-F26 Green,2,1,0.5,Online,Wed,12:00,12:30,Online 4
+E549,Linear Algebra,Lecture,Dr. Zahid Khan,BSSE-F25 Green,1,3,1.5,Classroom,Wed,12:00,13:30,A1-306.2
+E550,Linear Algebra,Lecture,Dr. Ihteram Ali,BSCS-F24 Red,1,3,1.5,Classroom,Wed,12:00,13:30,A1-304.3
+E551,Software Project Management,Lecture,Dr. Musadaq Mansoor,BSSE-F23 Green,1,3,1.5,Classroom,Wed,12:00,13:30,C1-B06
+E552,Big Data Management and Processing,Lecture,Dr. Muhammad Tariq,BSAI-F24 Green,1,3,1.5,Classroom,Wed,12:30,14:00,C1-B01
+E553,Data Structures & Algorithms,Lecture,Mr. Aamir Malik,BSCYS-F25 Red,1,3,1.5,Classroom,Wed,12:30,14:00,A1-205
+E554,Introduction to Cyber Security,Lecture,Dr. Rizwan Akhtar,BSCYS-F25 Green,1,3,1.5,Classroom,Wed,12:30,14:00,C1-B05
+E555,Cloud Computing,Lecture,Ms. Nawal Khan,BSCS-F24 Blue,1,3,1.5,Classroom,Wed,13:00,14:30,A2-108
+E556,Introduction to Cyber Security,Lecture,Ms. Ayesha Irshad,BSCYS-F24 Green,1,3,1.5,Lecture Theatre,Wed,13:00,14:30,A1-307(LT)
+E557,Professional Ethics,Lecture,Mr. Zubair Khan,BSAI-F25 Red;BSAI-F25 Yellow,2,4,2.0,Lecture Theatre,Wed,13:00,15:00,A1-207(LT)
+E558,Quantitative Reasoning-I,Lecture,Ms. Naima Bashir,BSCYS-F26 Green,1,3,1.5,Lecture Theatre,Wed,13:00,14:30,C2-(LT)
+E559,Vulnerability Assessment & Rev Engineering,Lecture,Dr. Nabeel Ahmed,BSCYS-F23 Blue;BSCYS-F23 Green,2,4,2.0,Classroom,Wed,13:00,15:00,A2-102
+E560,Applied Statistics,Lecture,Ms. Tayyaba Shaukat,BSDS-F25 Blue,1,3,1.5,Classroom,Wed,13:30,15:00,C1-B07
+E561,Artificial Intelligence,Lecture,Mr. Usama Ahmed Khan,BSCYS-F25 Blue,1,3,1.5,Classroom,Wed,13:30,15:00,A2-105
+E562,Artificial Intelligence,Lecture,Dr. Ihtisham Ali,BSDS-F25 Green,1,3,1.5,Classroom,Wed,13:30,15:00,C1-B04
+E563,Computer Networks,Lecture,Mr. Adil Ibrar Kazmi,BSSE-F24 Green,1,3,1.5,Classroom,Wed,13:30,15:00,A2-103
+E564,English Language & Communication Skills,Lecture,Mr. Adeel Ashraf,BSAI-F26 Red,1,3,1.5,Classroom,Wed,13:30,15:00,A1-304.1
+E565,Foundation Mathematics-1,Lecture,Ms. Aneela Bibi,BSDS-F26;BSSE-F26 Blue;BSSE-F26 Green,3,3,1.5,Classroom,Wed,13:30,15:00,A2-112
+E566,Linear Algebra,Lecture,Dr. Ihteram Ali,BSCS-F24 Green,1,3,1.5,Classroom,Wed,13:30,15:00,C1-B06
+E567,UI/UX Design,Lecture,Ms. Zainab Tahir,BSCS-F23 Red,1,3,1.5,Classroom,Wed,13:30,15:00,A1-304.3
+E568,Big Data Management and Processing,Lecture,Dr. Muhammad Tariq,BSAI-F24 Blue,1,3,1.5,Classroom,Wed,14:00,15:30,C1-B01
+E569,Data Structures & Algorithms Lab,Lab,Mr. Abdul Moiz,BSCS-F25 Blue,1,5,2.5,Computer Lab,Wed,14:00,16:30,C2-3CL
+E570,Design and Analysis of Algorithms,Lecture,Dr. Huma Ayub Vine,BSAI-F24 Green,1,3,1.5,Classroom,Wed,14:00,15:30,A1-304.4
+E571,Design and Analysis of Algorithms,Lecture,Dr. M. Shoaib Khan,BSCS-F24 Red,1,3,1.5,Classroom,Wed,14:00,15:30,A1-306.2
+E572,Differential Equations,Lecture,Dr. Nadia Khan,BSAI-F24 Orange,1,3,1.5,Classroom,Wed,14:00,15:30,A2-111
+E573,English Language & Communication Skills,Lecture,Mr. Sadeed Ahmad Khan,BSCS-F26 Red,1,3,1.5,Classroom,Wed,14:00,15:30,A1-304.2
+E574,Fundamentals of ICT,Lecture,Ms. Iqra Kanwal,BSCS-F26 Blue,1,2,1.0,Classroom,Wed,14:00,15:00,A1-205
+E575,Introduction to Cyber Security,Lecture,Dr. Rizwan Akhtar,BSCYS-F24 Blue,1,3,1.5,Classroom,Wed,14:00,15:30,C1-B02
+E576,Software Engineering,Lecture,Dr. Israr ur Rehman,BSCS-F24 Yellow,1,3,1.5,Classroom,Wed,14:00,15:30,A1-306.1
+E577,Applied Physics Lab,Lab,Mr. Muhammad Umair LE,BSAI-F26 Yellow,1,5,2.5,Physics Lab,Wed,14:30,17:00,A1-301 Phy(Lab)
+E578,Computer Networks Lab,Lab,Mr. Ahsan Naseer,BSSE-F24 Red,1,5,2.5,Computer Lab,Wed,14:30,17:00,C2-2CL
+E579,Computer Organization & Assembly Language Lab,Lab,Ms. Zawish Noor,BSCYS-F24 Green,1,5,2.5,Computer Lab,Wed,14:30,17:00,C2-8CL
+E580,Data Structures & Algorithms,Lecture,Ms. Mahnoor,BSAI-F25 Orange,1,3,1.5,Classroom,Wed,14:30,16:00,C1-B05
+E581,Data Structures & Algorithms Lab,Lab,Ms. Inshira Hassan,BSAI-F25 Green,1,5,2.5,Computer Lab,Wed,14:30,17:00,C2-7CL
+E582,Data Structures & Algorithms Lab,Lab,Mr. Muddasar Yasin,BSCS-F25 Green,1,5,2.5,Computer Lab,Wed,14:30,17:00,C2-1CL
+E583,Data Structures & Algorithms Lab,Lab,Mr. Osama Niazi,BSSE-F25 Green,1,5,2.5,Computer Lab,Wed,14:30,17:00,A1-CL
+E584,Deep Learning,Lecture,Ms. Rameesha Zia,BSCS-F23 Blue,1,3,1.5,Classroom,Wed,14:30,16:00,A1-206
+E585,Digital Image Processing Lab,Lab,Mr. Khizer Hayat,BSAI-S24 Green,1,5,2.5,Computer Lab,Wed,14:30,17:00,C2-4CL
+E586,Digital Logic Design Lab,Lab,Mr. Yaseen Khan,BSCS-F25 Red,1,5,2.5,DLD Lab,Wed,14:30,17:00,A2-304 DLD(Lab)
+E587,Numerical Computations,Lecture,Dr. Tariq Hussain,BSCS-F24 Blue,1,4,2.0,Classroom,Wed,14:30,16:30,C1-B08
+E588,Parallel and Distributed Computing Lab,Lab,Mr. Ahmed,BSAI-F23 Green,1,5,2.5,Computer Lab,Wed,14:30,17:00,A2-302 CL
+E589,Programming for Artificial Intelligence Lab,Lab,Mr. Nafees Ahmed,BSAI-F25 Blue,1,5,2.5,Computer Lab,Wed,14:30,17:00,C2-5CL
+E590,Applied Statistics,Lecture,Ms. Tayyaba Shaukat,BSDS-F25 Green,1,3,1.5,Classroom,Wed,15:00,16:30,C1-B04
+E591,Artificial Intelligence,Lecture,Mr. Usama Ahmed Khan,BSCYS-F25 Red,1,3,1.5,Classroom,Wed,15:00,16:30,A2-112
+E592,Artificial Neural Networks,Lecture,Dr. Sheharyar Khan,BSAI-S24 Blue,1,4,2.0,Classroom,Wed,15:00,17:00,C1-B07
+E593,Computer Networks,Lecture,Mr. Tariq Khan,BSAI-F24 Yellow,1,3,1.5,Classroom,Wed,15:00,16:30,A2-102
+E594,Data Structures & Algorithms,Lecture,Mr. Aamir Malik,BSAI-F25 Yellow,1,3,1.5,Classroom,Wed,15:00,16:30,A2-103
+E595,Digital Image Processing,Lecture,Mr. Assad Ali,BSDS-F24,1,3,1.5,Lecture Theatre,Wed,15:00,16:30,A1-207(LT)
+E596,Fundamentals of ICT,Lecture,Ms. Iqra Kanwal,BSAI-F26 Green,1,2,1.0,Lecture Theatre,Wed,15:00,16:00,A1-307(LT)
+E597,Introduction to Data Science,Lecture,Mr. Salman Javed,BSDS-F25 Blue,1,4,2.0,Classroom,Wed,15:00,17:00,A2-108
+E598,Machine Learning,Lecture,Dr. Abid Ali,BSAI-F24 Red,1,4,2.0,Classroom,Wed,15:00,17:00,A1-304.1
+E599,Natural Language Processing,Lecture,Mr. Usman Nawaz,BSAI-F23 Yellow,1,4,2.0,Classroom,Wed,15:00,17:00,C1-B06
+E600,Natural Language Processing Lab,Lab,Mr. Raja Siraj Gul,BSDS-F23;BSDS-S23,2,4,2.0,Computer Lab,Wed,15:00,17:00,B1-305 CL
+E601,Software Design and Architecture,Lecture,Dr. Nabeel Ahmed,BSSE-F24 Blue,1,4,2.0,Classroom,Wed,15:00,17:00,A1-304.3
+E602,Computer Networks,Lecture,Mr. Adil Ibrar Kazmi,BSAI-F24 Green,1,3,1.5,Classroom,Wed,15:30,17:00,C1-B02
+E603,Design and Analysis of Algorithms,Lecture,Dr. Huma Ayub Vine,BSAI-F24 Blue,1,3,1.5,Classroom,Wed,15:30,17:00,A1-304.4
+E604,English Language & Communication Skills,Lecture,Mr. Sadeed Ahmad Khan,BSCS-F26 Red,1,3,1.5,Classroom,Wed,15:30,17:00,A1-304.2
+E605,Foundation Mathematics-1,Lecture,Ms. Maryam Kousar,BSCYS-F26 Blue;BSCYS-F26 Green,2,3,1.5,Classroom,Wed,15:30,17:00,A1-205
+E606,Foundation Mathematics-1,Lecture,Ms. Aneela Bibi,BSDS-F26;BSSE-F26 Blue;BSSE-F26 Green,3,3,1.5,Lecture Theatre,Wed,15:30,17:00,C2-(LT)
+E607,Software Engineering,Lecture,Dr. Israr ur Rehman,BSCS-F24 Red,1,3,1.5,Classroom,Wed,15:30,17:00,A1-306.1
+E608,Software Project Management,Lecture,Dr. Musadaq Mansoor,BSSE-F23 Blue,1,3,1.5,Classroom,Wed,15:30,17:00,C1-B01
+E609,Technical & Business Writing,Lecture,Mr. Yasin Danish,BSCYS-F25 Blue,1,3,1.5,Classroom,Wed,15:30,17:00,A2-105
+E610,Pakistan Studies,Online,Dr. Touqeer Akhtar Nasir,BSCS-F26 Blue;BSCS-F26 Green,2,2,1.0,Online,Wed,16:00,17:00,Online 8
