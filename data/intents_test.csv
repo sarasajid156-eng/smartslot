@@ -1,0 +1,25 @@
+text,intent
+wht is nxt class,next_class
+which lecture do i have after now,next_class
+where should i go next,next_class
+whats coming next for me,next_class
+next one please,next_class
+which course is after this,next_class
+how mch time to walk there,walking_time
+is C2 far from A1,walking_time
+how long will it take me to get to the lab,walking_time
+can i make it to the next room in time,walking_time
+walk time B1 to A2,walking_time
+how many mins away is my class,walking_time
+show todays clases,today_schedule
+what have i got today,today_schedule
+whole day timetable,today_schedule
+any lectures today,today_schedule
+tell me everything i have today,today_schedule
+today plan,today_schedule
+wen am i free,free_gaps
+do i get a break today,free_gaps
+is there time for lunch,free_gaps
+any spare hour today,free_gaps
+gaps in my timetable,free_gaps
+when am i not busy,free_gaps

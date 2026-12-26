@@ -1,0 +1,91 @@
+text,intent
+what is my next class,next_class
+whats my next class,next_class
+next class,next_class
+which class do i have next,next_class
+what do i have after this,next_class
+where do i have to be next,next_class
+when is my next lecture,next_class
+tell me the upcoming class,next_class
+what is coming up now,next_class
+do i have a class after this one,next_class
+next lecture please,next_class
+which lab is next,next_class
+what should i attend now,next_class
+upcoming lecture,next_class
+which room is my next class in,next_class
+what class comes after this,next_class
+my next period,next_class
+who is teaching me next,next_class
+how long to walk to my next class,walking_time
+walking time to next room,walking_time
+how far is the next class,walking_time
+how many minutes to get there,walking_time
+how long does it take to reach A2,walking_time
+distance from A1 to C2,walking_time
+walk from B1 to C1,walking_time
+can i reach my next class on time,walking_time
+how much time to walk,walking_time
+is the next room far away,walking_time
+how long from A1 to B1,walking_time
+will i be late if i walk,walking_time
+time needed to go to C2,walking_time
+how far is building C1,walking_time
+minutes between A2 and C2,walking_time
+should i leave now to reach the room,walking_time
+walking duration please,walking_time
+is it a long walk,walking_time
+what is my schedule today,today_schedule
+todays timetable,today_schedule
+show my classes for today,today_schedule
+what classes do i have today,today_schedule
+todays lectures,today_schedule
+list all my classes today,today_schedule
+what does my day look like,today_schedule
+show today plan,today_schedule
+give me the timetable for today,today_schedule
+how many classes today,today_schedule
+do i have any lab today,today_schedule
+full schedule for today,today_schedule
+what am i doing today,today_schedule
+today schedule please,today_schedule
+show me my day,today_schedule
+which courses are on today,today_schedule
+my timetable today,today_schedule
+is today busy,today_schedule
+when am i free today,free_gaps
+do i have any free time,free_gaps
+show my free gaps,free_gaps
+when is my break,free_gaps
+any gap between classes,free_gaps
+free slots today,free_gaps
+when can i eat lunch,free_gaps
+how long is my break,free_gaps
+am i free now,free_gaps
+what time do i have off,free_gaps
+is there a gap after this class,free_gaps
+free periods today,free_gaps
+when can i go to the library,free_gaps
+empty time in my day,free_gaps
+how much spare time do i have,free_gaps
+breaks between lectures,free_gaps
+when do i get a rest,free_gaps
+when is there no class,free_gaps
+tell me a joke,unknown
+hello,unknown
+how are you,unknown
+what is the weather like,unknown
+who are you,unknown
+thank you,unknown
+play some music,unknown
+what is two plus two,unknown
+i am bored,unknown
+write me an email,unknown
+what is machine learning,unknown
+good morning,unknown
+order me food,unknown
+who won the match,unknown
+open youtube,unknown
+hi,unknown
+hi there,unknown
+hey,unknown

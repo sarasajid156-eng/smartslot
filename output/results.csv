@@ -1,0 +1,21 @@
+batch,method,score,total_gap_minutes,long_gaps_2h_plus,impossible_walks_students,impossible_walks_teachers,heavy_days
+F23,old,3539.1,2370,7,9,3,3
+F23,baseline,2205.5,510,0,17,2,17
+F23,backtracking,1646.2,300,1,13,3,21
+F23,hill climbing,0,0,0,0,0,0
+F24,old,10684.7,6000,21,38,13,9
+F24,baseline,4213.5,720,0,35,8,38
+F24,backtracking,3610.2,1260,0,24,16,33
+F24,hill climbing,0,0,0,0,0,0
+F25,old,9973.2,5910,20,32,4,15
+F25,baseline,4842.8,750,2,40,5,31
+F25,backtracking,4520.8,900,1,36,16,34
+F25,hill climbing,0,0,0,0,0,0
+F26,old,8915.1,5580,19,25,5,14
+F26,baseline,2879.1,930,1,19,2,29
+F26,backtracking,2816.4,630,0,22,7,31
+F26,hill climbing,0,0,0,0,0,0
+ALL,old,35637.4,21120,73,114,37,42
+ALL,baseline,29981.5,14070,46,140,73,49
+ALL,backtracking,20623.8,6960,19,129,78,97
+ALL,hill climbing,1812.9,1980,0,1,1,1

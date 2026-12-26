@@ -76,19 +76,27 @@ def load_events(path, rooms):
         if r["event_id"] in seen:
             raise DataError(f"Duplicate event id {r['event_id']}")
         seen.add(r["event_id"])
-        if r["old_day"] not in DAYS:
-            raise DataError(f"Unknown day '{r['old_day']}' {where}")
-        start = to_minutes(r["old_start"], where)
-        end = to_minutes(r["old_end"], where)
-        if end <= start:
-            raise DataError(f"End time is not after start time {where}")
-        if start < DAY_START or end > DAY_END:
-            raise DataError(f"Class is outside 09:00-17:00 {where}")
-        duration = int(r["duration_slots"]) * SLOT_MIN
-        if duration != end - start:
-            raise DataError(f"Duration does not match start/end {where}")
-        if r["old_room"] not in rooms:
-            raise DataError(f"Unknown room '{r['old_room']}' {where}")
+        # a NEW class (added with add_class.py) has no old day, time or room
+        is_new = not any(r[c].strip() for c in ("old_day", "old_start", "old_end", "old_room"))
+        if is_new:
+            duration = int(r["duration_slots"]) * SLOT_MIN
+            if not 0 < duration <= DAY_END - DAY_START:
+                raise DataError(f"Impossible class length {where}")
+            start, end = 0, duration
+        else:
+            if r["old_day"] not in DAYS:
+                raise DataError(f"Unknown day '{r['old_day']}' {where}")
+            start = to_minutes(r["old_start"], where)
+            end = to_minutes(r["old_end"], where)
+            if end <= start:
+                raise DataError(f"End time is not after start time {where}")
+            if start < DAY_START or end > DAY_END:
+                raise DataError(f"Class is outside 09:00-17:00 {where}")
+            duration = int(r["duration_slots"]) * SLOT_MIN
+            if duration != end - start:
+                raise DataError(f"Duration does not match start/end {where}")
+            if r["old_room"] not in rooms:
+                raise DataError(f"Unknown room '{r['old_room']}' {where}")
         if not r["teacher"].strip():
             raise DataError(f"Class has no teacher {where}")
         groups = [g for g in r["groups"].split(";") if g]
