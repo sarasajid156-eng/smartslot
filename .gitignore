@@ -1,3 +1,6 @@
 __pycache__/
 output/timetable*.csv
 *.bak
+
+output/changes.json*
+.streamlit/secrets.toml
