@@ -244,41 +244,6 @@ SmartSlot/
 └── README.md
 ```
 
-## Installation & Setup
-
-Follow these steps to run SmartSlot locally.
-
-### Step 1: Clone the Repository
-
-```bash
-git clone <your-repository-url>
-cd SmartSlot
-```
-
-### Step 2: Install Dependencies
-
-```bash
-python -m pip install -r requirements.txt
-```
-
-### Step 3: Run the Web Application
-
-```bash
-python -m streamlit run app.py
-```
-
-The application will open in your default web browser.
-
-### Step 4: Configure Editing Access
-
-Create a `.streamlit/secrets.toml` file:
-
-```toml
-EDIT_PASSWORD = "choose-your-own-password"
-```
-
-For the online Streamlit application, configure the same setting in the application's Secrets settings.
-
 ## Available Commands
 
 SmartSlot includes separate scripts for timetable generation, optimization, assistant evaluation, and testing.
