@@ -316,14 +316,6 @@ By combining timetable optimization, an interactive web application, and a smart
 
 <div align="center">
 
-# 🌄 SmartSlot
-
-### Smarter Scheduling. Better Time Management.
-
-**School of Computing | Fall 2026**
-
-</div>
-
 ## 👩‍💻 Team Members
 
 | Team Member | Responsibilities |
@@ -331,7 +323,6 @@ By combining timetable optimization, an interactive web application, and a smart
 | **Sara Sajid** | Timetable solver and typed assistant |
 | **Tayyaba Noor** | Web application and voice assistant |
 | **Nimra Manahil** | Scheduling requirements analysis and optimization evaluation |
-|:------------------|:--------------------------------------------------------------|
 
 
 
