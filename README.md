@@ -1,6 +1,6 @@
  <div align="center">
 
-# 🌄 SmartSlot
+# SmartSlot
 
 ### Intelligent University Timetable Generator & Smart Assistant
 
@@ -8,21 +8,21 @@
 
 An intelligent timetable generation and management system developed for the School of Computing using Fall 2026 academic data.
 
-[🚀 Launch SmartSlot](https://smartslot-jglexjw3uyqlyyblyybad9.streamlit.app/)
+[Launch SmartSlot](https://smartslot-jglexjw3uyqlyyblyybad9.streamlit.app/)
 
 ![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-Web%20Application-FF4B4B?logo=streamlit&logoColor=white)
 ![Scikit-learn](https://img.shields.io/badge/Scikit--Learn-Machine%20Learning-F7931E?logo=scikitlearn&logoColor=white)
 ![Project](https://img.shields.io/badge/Project-Semester%20Project-blue)
 
-| 📚 610 Classes | ⚡ Intelligent Optimization | 🎙️ Voice Assistant |
+| 610 Classes | Intelligent Optimization | Voice Assistant |
 |:---:|:---:|:---:|
 
 </div>
 
 ---
 
-## 📖 About SmartSlot
+## About SmartSlot
 
 Managing a university timetable is a complex task involving hundreds of classes, multiple teachers, student groups, classrooms, and scheduling restrictions. Even a small scheduling conflict can affect the entire academic routine.
 
@@ -34,11 +34,11 @@ Along with timetable generation, SmartSlot provides a smart assistant that helps
 
 The goal is to make university timetable management more organized, accessible, and efficient.
 
-## ✨ Key Features
+## Key Features
 
 SmartSlot combines intelligent scheduling, timetable management, and machine learning in one platform.
 
-### 1. 🧠 Intelligent Timetable Generation
+### 1. Intelligent Timetable Generation
 
 - Automatically generates a complete university timetable using academic scheduling data.
 - Handles 610 classes across multiple student groups, teachers, and classrooms.
@@ -46,7 +46,7 @@ SmartSlot combines intelligent scheduling, timetable management, and machine lea
 - Prevents teachers, student groups, and classrooms from being assigned to multiple classes at the same time.
 - Supports timetable generation from scratch through an automated scheduling process.
 
-### 2. ⚡ Advanced Timetable Optimization
+### 2. Advanced Timetable Optimization
 
 - Uses multiple algorithms to generate and improve timetable arrangements.
 - Applies backtracking to handle difficult scheduling situations and resolve blocking assignments.
@@ -56,7 +56,7 @@ SmartSlot combines intelligent scheduling, timetable management, and machine lea
 - Reduces impossible walks between classrooms for students and teachers.
 - Evaluates different scheduling approaches to identify the most effective solution.
 
-### 3. 📅 Interactive Timetable Viewer
+### 3. Interactive Timetable Viewer
 
 - Search for a particular student section or batch.
 - View complete weekly class schedules.
@@ -64,7 +64,7 @@ SmartSlot combines intelligent scheduling, timetable management, and machine lea
 - Access timetable information through an easy-to-use web interface.
 - Quickly check class days and timings without manually searching through timetable files.
 
-### 4. 🎙️ AI-Powered Smart Assistant
+### 4. AI-Powered Smart Assistant
 
 SmartSlot includes an intelligent assistant that helps students interact with timetable information using natural language.
 
@@ -82,7 +82,7 @@ SmartSlot includes an intelligent assistant that helps students interact with ti
 | Keyword-Based Approach | 66.7% |
 | **TF-IDF + Logistic Regression** | **95.8%** |
 
-### 5. ⏰ Smart Free-Time Checking
+### 5. Smart Free-Time Checking
 
 SmartSlot helps students make better use of the time between their classes.
 
@@ -91,7 +91,7 @@ SmartSlot helps students make better use of the time between their classes.
 - Get assistance with simple time-related questions.
 - Make it easier to understand how much free time is available during the academic day.
 
-### 6. 🛠️ Timetable Management
+### 6. Timetable Management
 
 SmartSlot also provides additional management functionality for handling timetable changes.
 
@@ -102,7 +102,7 @@ SmartSlot also provides additional management functionality for handling timetab
 - Update an existing timetable while attempting to preserve its previous arrangements.
 - Minimize unnecessary changes when new events are introduced.
 
-### 7. 🔄 Intelligent Timetable Updates
+### 7. Intelligent Timetable Updates
 
 Unlike generating a completely new schedule every time a change is required, SmartSlot provides an update mechanism that works with the existing timetable.
 
@@ -113,11 +113,11 @@ Unlike generating a completely new schedule every time a change is required, Sma
 
 ---
 
-## 🌐 Live Web Application
+## Live Web Application
 
 Experience SmartSlot through its interactive web application:
 
-### [🚀 Open SmartSlot](https://smartslot-jglexjw3uyqlyyblyybad9.streamlit.app/)
+### [Open SmartSlot](https://smartslot-jglexjw3uyqlyyblyybad9.streamlit.app/)
 
 The application brings the main project functionalities together in one place, allowing users to explore schedules, interact with the assistant, and access timetable management features.
 
@@ -130,7 +130,7 @@ The application brings the main project functionalities together in one place, a
 - Additional class and event management.
 - Weekly schedule access.
 
-## ⚙️ How SmartSlot Works
+## How SmartSlot Works
 
 SmartSlot follows a structured process to generate, optimize, and manage university timetables.
 
@@ -142,7 +142,7 @@ SmartSlot follows a structured process to generate, optimize, and manage univers
 6. **Timetable Output:** Saves the generated timetable for further use.
 7. **User Interaction:** Makes timetable information accessible through the web application and smart assistant.
 
-## 🧩 Algorithms & Techniques
+## Algorithms & Techniques
 
 | Algorithm / Technique | Role in SmartSlot |
 |:---|:---|
@@ -177,7 +177,7 @@ SmartSlot follows a structured process to generate, optimize, and manage univers
 
 The optimization process aims to minimize the overall penalty score. A lower score represents a more efficient timetable.
 
-## 📊 Performance & Results
+## Performance & Results
 
 SmartSlot was tested using all **610 classes** from the Fall 2026 academic dataset.
 
@@ -204,7 +204,7 @@ Four timetable configurations were evaluated to compare their performance.
 
 ---
 
-## 🛠️ Technologies & Tools
+## Technologies & Tools
 
 | Technology | Application |
 |:---|:---|
@@ -216,7 +216,7 @@ Four timetable configurations were evaluated to compare their performance.
 | CSV | Academic data and timetable storage |
 | Python Unittest | Automated testing |
 
-## 📂 Project Structure
+## Project Structure
 
 ```text
 SmartSlot/
@@ -244,7 +244,7 @@ SmartSlot/
 └── README.md
 ```
 
-## 🚀 Installation & Setup
+## Installation & Setup
 
 Follow these steps to run SmartSlot locally.
 
@@ -279,7 +279,7 @@ EDIT_PASSWORD = "choose-your-own-password"
 
 For the online Streamlit application, configure the same setting in the application's Secrets settings.
 
-## 💻 Available Commands
+## Available Commands
 
 SmartSlot includes separate scripts for timetable generation, optimization, assistant evaluation, and testing.
 
@@ -306,7 +306,7 @@ SmartSlot includes separate scripts for timetable generation, optimization, assi
 - Room capacities and group sizes are missing, so class size is not checked.
 - Claim: the real timetable may follow rules we do not know.
 
-## 🎯 Project Goal
+## Project Goal
 
 SmartSlot aims to demonstrate how intelligent algorithms and machine learning can improve university timetable scheduling and management.
 
@@ -316,7 +316,7 @@ By combining timetable optimization, an interactive web application, and a smart
 
 <div align="center">
 
-## 👩‍💻 Team Members
+## Team Members
 
 | Team Member | Responsibilities |
 |:---|:---|
